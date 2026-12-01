@@ -1,535 +1,407 @@
 <!doctype html>
-<html lang="es-MX">
+<html lang="es-MX" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agencia de marketing médico en Tijuana | Meridian</title>
-<meta name="description" content="Llenamos la agenda de tu clínica: atraemos pacientes, contestamos en minutos y agendamos por ti. Primer mes gratis para las primeras 10 clínicas en Tijuana y Baja California.">
-<link rel="canonical" href="/">
+<title>Meridian · Agencia de crecimiento para médicos en Tijuana</title>
+<meta name="description" content="Más pacientes, mejores pacientes y ninguno sin respuesta. Instalación sin costo: paga cuando llegue el primer paciente nuevo. Agende su diagnóstico de 15 minutos.">
+<link rel="canonical" href="https://meridian-50y.pages.dev/">
+<meta name="theme-color" content="#F7F4F0">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Agencia de marketing médico en Tijuana | Meridian">
-<meta property="og:description" content="Llenamos la agenda de tu clínica: atraemos pacientes, contestamos en minutos y agendamos por ti. Primer mes gratis para las primeras 10 clínicas en Tijuana y Baja California.">
-<meta property="og:image" content="/img/og.jpg">
 <meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Meridian">
+<meta property="og:title" content="Meridian · Agencia de crecimiento para médicos en Tijuana">
+<meta property="og:description" content="Más pacientes, mejores pacientes y ninguno sin respuesta. Instalación sin costo: paga cuando llegue el primer paciente nuevo. Agende su diagnóstico de 15 minutos.">
+<meta property="og:url" content="https://meridian-50y.pages.dev/">
+<meta property="og:image" content="https://meridian-50y.pages.dev/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Meridian. Agencia de crecimiento para médicos en Tijuana.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#9B2226">
+<meta name="twitter:title" content="Meridian · Agencia de crecimiento para médicos en Tijuana">
+<meta name="twitter:description" content="Más pacientes, mejores pacientes y ninguno sin respuesta. Instalación sin costo: paga cuando llegue el primer paciente nuevo. Agende su diagnóstico de 15 minutos.">
+<meta name="twitter:image" content="https://meridian-50y.pages.dev/img/og.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
-<!--
-  Secciones adaptadas de UI Layouts (ui-layouts.com), traducidas de React/Tailwind a HTML y CSS:
-  Hero: hero-digital-success · Para quién/Qué recibes/Qué sigue: feature-bento · Calculadora: stats-bento + range-slider
-  Cómo funciona: stacking-card · Solicitar: pricing-overview · Misión: text-scroll-animation · Preguntas: faq-minimilastic · Cierre: footer-bold
--->
-<style>
-:root{
-  --red:#9B2226;--red-deep:#6A1218;--red-soft:#F2A7A9;--blush:#EFC9C6;
-  --cream:#F7F4F0;--cream-2:#EFE8DF;--cream-3:#E6DCCF;
-  --grey:#6E6E73;--grey-2:#3A3A3C;--ink:#1D1D1F;--night:#141416;
-  --line:rgba(29,29,31,0.12);
-  --r-xl:28px;--r-lg:20px;--r-md:14px;
-  --display:'Inter Tight','Inter',-apple-system,BlinkMacSystemFont,sans-serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:clip}
-a{color:var(--red);text-decoration:none}a:hover{text-decoration:underline}
-h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-0.035em;margin:0}
-.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 24px}
-.eyebrow{font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--red)}
-.hl{background:linear-gradient(transparent 60%,var(--blush) 60%);padding:0 .06em}
-.badge{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:7px 14px;font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase}
-.pulse{position:relative;width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}
-.pulse::after{content:"";position:absolute;inset:0;border-radius:50%;background:inherit;animation:ping 1.6s cubic-bezier(0,0,.2,1) infinite}
-@keyframes ping{75%,100%{transform:scale(2.4);opacity:0}}
-input[type=range]{width:100%;height:44px;margin:0}
-
-/* ---------- animaciones de entrada (TimelineAnimation de UI Layouts: desenfoque a nítido, en secuencia) ---------- */
-@keyframes tl{from{opacity:0;filter:blur(16px);transform:translateY(14px)}to{opacity:1;filter:none;transform:none}}
-.tl{animation:tl .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0) * .14s)}
-@supports (animation-timeline:view()){
-  .reveal{animation:tl linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
-}
-@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-@keyframes cardin{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:none}}
-@keyframes blink{0%,80%,100%{opacity:.35}40%{opacity:1}}
-.pop{animation:pop .35s ease both}
-.card-in{animation:cardin .55s cubic-bezier(.2,.8,.2,1) both}
-.dot{width:7px;height:7px;border-radius:50%;background:#fff;display:inline-block;animation:blink 1s infinite}
-
-/* ---------- botón deslizable (se conserva del sitio actual) ---------- */
-.slide{position:relative;width:min(100%,clamp(300px,34vw,440px));height:60px;border-radius:999px;background:linear-gradient(135deg,var(--red),var(--red-deep));box-shadow:inset 0 1px 0 rgba(255,255,255,0.28),inset 0 -1px 0 rgba(0,0,0,0.2),0 14px 34px rgba(155,34,38,0.32);overflow:hidden;user-select:none;-webkit-user-select:none;flex:none;--x:0px;--p:0}
-.slide::before{content:"";position:absolute;top:0;left:0;bottom:0;width:calc(var(--x) + 60px);background:rgba(255,255,255,0.14);border-radius:999px;transition:width .4s cubic-bezier(.2,.8,.2,1)}
-.slide>a{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding-left:56px;font-size:16px;font-weight:600;letter-spacing:-0.01em;text-decoration:none !important;color:#fff;opacity:calc(1 - var(--p) * 1.5);background:linear-gradient(90deg,rgba(255,255,255,.5) 0%,#fff 40%,rgba(255,255,255,.5) 80%) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:slshine 3s linear infinite}
-.slide .knob{position:absolute;top:4px;left:4px;width:52px;height:52px;border-radius:50%;background:#fff;color:var(--red);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,0.28);transform:translateX(var(--x));transition:transform .4s cubic-bezier(.2,.8,.2,1);cursor:grab;touch-action:none;z-index:2}
-.slide:hover .knob{animation:slnudge 1.3s ease-in-out infinite}
-.slide.drag::before,.slide.drag .knob{transition:none;animation:none}
-.slide.drag .knob{cursor:grabbing}
-.slide.light{background:#fff;box-shadow:0 14px 34px rgba(0,0,0,0.25)}
-.slide.light>a{background:linear-gradient(90deg,rgba(155,34,38,.55) 0%,var(--red) 40%,rgba(155,34,38,.55) 80%) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text}
-.slide.light::before{background:rgba(155,34,38,0.08)}
-.slide.light .knob{background:var(--red);color:#fff}
-@keyframes slshine{to{background-position:-200% 0}}
-@keyframes slnudge{50%{margin-left:7px}}
-
-/* ---------- 1 · HERO (hero-digital-success) ---------- */
-.hero{position:relative;isolation:isolate;padding-bottom:8px}
-.hero-bg{position:absolute;inset:0;z-index:-1;overflow:clip;pointer-events:none;background:var(--cream)}
-.hero-bg i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.75;animation:drift 18s ease-in-out infinite alternate}
-.hero-bg i:nth-child(1){width:620px;height:620px;right:-120px;top:-180px;background:radial-gradient(circle,rgba(155,34,38,0.55),transparent 65%)}
-.hero-bg i:nth-child(2){width:560px;height:560px;left:-160px;top:180px;background:radial-gradient(circle,rgba(239,201,198,0.95),transparent 65%);animation-duration:22s}
-.hero-bg i:nth-child(3){width:520px;height:520px;right:8%;top:760px;background:radial-gradient(circle,rgba(155,34,38,0.30),transparent 65%);animation-duration:26s}
-.hero-bg::after{content:"";position:absolute;inset:0;opacity:.35;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.35 0 0 0 0 0.3 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-@keyframes drift{to{transform:translate(60px,40px) scale(1.08)}}
-.nav{position:sticky;top:12px;z-index:30;margin:14px auto 0;width:calc(100% - 32px);max-width:1112px;min-height:64px;padding:0 10px 0 22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;border-radius:999px;background:rgba(255,255,255,0.62);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,0.7);box-shadow:0 10px 40px rgba(80,20,22,0.08)}
-.brand{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:600;letter-spacing:-0.02em;color:var(--ink)}
-.nav-links{display:flex;gap:4px 32px;font-size:14px;font-weight:500}
-.nav-links a{color:var(--ink)}
-.nav-cta{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border-radius:999px;background:var(--ink);color:#fff;font-size:14px;font-weight:600;transition:background .25s ease}
-.nav-cta:hover{background:var(--red);text-decoration:none}
-.nav-cta .pulse{color:#F2A7A9}
-.hero-copy{display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:72px}
-.hero-copy .badge{background:rgba(155,34,38,0.08);color:var(--red);border:1px solid rgba(155,34,38,0.18)}
-.hero h1{margin-top:24px;font-size:clamp(44px,8vw,104px);line-height:.98;letter-spacing:-0.045em;max-width:1000px}
-.hero-sub{margin:28px 0 0;font-size:clamp(19px,2.2vw,25px);line-height:1.35;color:var(--grey);max-width:760px}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:16px 28px;margin-top:40px;align-items:center;justify-content:center}
-.hero-ctas>a{font-size:18px;font-weight:500}
-.hero-note{margin-top:16px;font-size:14px;color:var(--grey)}
-.device{margin:72px auto 0;width:100%;max-width:600px;padding:10px;border-radius:var(--r-xl);background:rgba(255,255,255,0.45);border:1px solid rgba(255,255,255,0.8);box-shadow:0 50px 120px rgba(80,20,22,0.18);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
-.device-in{background:rgba(255,255,255,0.86);border-radius:calc(var(--r-xl) - 8px);padding:22px;display:flex;flex-direction:column;gap:12px;text-align:left;min-height:700px}
-
-/* ---------- 2 · RESUMEN (feature-bento) ---------- */
-.sec{padding:clamp(64px,8vw,112px) 0}
-.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{border-radius:var(--r-xl);padding:clamp(24px,3vw,36px);position:relative;overflow:hidden}
-.b-photo{grid-column:span 2;min-height:520px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;background:var(--night)}
-.b-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 45%;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
-.b-photo:hover img{transform:scale(1.04)}
-.b-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,8,8,0.88) 8%,rgba(20,8,8,0.35) 55%,transparent)}
-.b-photo>div{position:relative;z-index:1;display:flex;flex-direction:column;gap:14px;max-width:620px}
-.b-photo .badge{align-self:flex-start;background:rgba(255,255,255,0.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff}
-.b-photo .badge .pulse{color:#F2A7A9}
-.b-photo h3,.b-steps h3{font-size:clamp(28px,3vw,38px);line-height:1.06;letter-spacing:-0.03em}
-.b-photo p{margin:0;font-size:17px;line-height:1.5;color:rgba(255,255,255,0.86)}
-.b-list{display:flex;align-items:flex-end;padding:8px 0 8px 8px}
-.b-list h3{font-size:clamp(44px,5.4vw,76px);line-height:.95;letter-spacing:-0.045em;color:var(--red)}
-@media (max-width:900px){.b-list{padding:8px 0}}
-.icon-tile{width:52px;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--red),var(--red-deep));color:#fff;flex:none}
-.ticks{display:flex;flex-direction:column;gap:12px;margin-top:4px}
-.ticks div{display:flex;gap:12px;font-size:16px;line-height:1.45;align-items:flex-start}
-.ticks svg{flex:none;margin-top:2px;color:var(--red)}
-.b-demo{grid-column:1/-1;display:flex;justify-content:center}
-.b-demo .device{margin:24px auto 0}
-.b-steps{grid-column:1/-1;background:linear-gradient(135deg,#232326,var(--night));color:#fff;display:grid;grid-template-columns:minmax(220px,1fr) 2.4fr;gap:28px 48px;align-items:start}
-.b-steps .eyebrow{color:var(--red-soft)}
-.b-steps::before{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(155,34,38,0.55),transparent 65%);filter:blur(10px)}
-.b-steps>*{position:relative}
-.steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.step{border-radius:var(--r-lg);background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);padding:20px;display:flex;flex-direction:column;gap:14px;font-size:16px;line-height:1.45;color:rgba(255,255,255,0.88)}
-.step b{font-family:var(--display);font-size:30px;line-height:1;letter-spacing:-0.03em;color:var(--red-soft)}
-.b-steps .slide{grid-column:2;width:min(100%,440px)}
-
-/* ---------- 3 · CALCULADORA (stats-bento + range-slider) ---------- */
-.sec-head{max-width:780px;display:flex;flex-direction:column;gap:14px;margin-bottom:40px}
-.sec-head h2{font-size:clamp(34px,5vw,62px);line-height:1.03}
-.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
-.s-main{grid-column:span 3;grid-row:span 2;background:var(--night);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:460px}
-.s-main::before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(45deg,#3a3a3a 0 1px,transparent 1px 10px);-webkit-mask-image:radial-gradient(ellipse 80% 50% at 100% 0%,#000 70%,transparent 110%);mask-image:radial-gradient(ellipse 80% 50% at 100% 0%,#000 70%,transparent 110%);opacity:.7}
-.s-main>*{position:relative}
-.s-main .badge{background:#2a2a2d;color:#b9b9bf;align-self:flex-start;letter-spacing:.12em;font-size:11px}
-.s-big{font-family:var(--display);font-size:clamp(44px,5.6vw,80px);font-weight:700;letter-spacing:-0.045em;line-height:1;color:#F2A7A9;white-space:nowrap}
-.s-main p{margin:0;font-size:17px;line-height:1.5;color:#b9b9bf;max-width:440px}
-.s-main p b{color:#fff}
-.s-ctrl{grid-column:span 3;background:none;border:0;border-radius:0;overflow:visible;padding:8px 4px 8px 12px;display:flex;flex-direction:column;justify-content:center;gap:22px}
-@media (max-width:900px){.s-ctrl{padding:12px 0}}
-.rng label{display:flex;justify-content:space-between;gap:12px;font-size:16px;font-weight:600;margin-bottom:2px}
-.rng label span:last-child{font-family:var(--display);color:var(--red);font-size:18px;letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
-.rng input{-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer}
-.rng input::-webkit-slider-runnable-track{height:8px;border-radius:999px;background:linear-gradient(90deg,var(--red) var(--f,50%),var(--cream-3) var(--f,50%))}
-.rng input::-moz-range-track{height:8px;border-radius:999px;background:var(--cream-3)}
-.rng input::-moz-range-progress{height:8px;border-radius:999px;background:var(--red)}
-.rng input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-9px;border-radius:50%;background:#fff;border:2px solid var(--red);box-shadow:0 4px 12px rgba(155,34,38,0.3);transition:transform .15s}
-.rng input::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:2px solid var(--red);box-shadow:0 4px 12px rgba(155,34,38,0.3)}
-.rng input:active::-webkit-slider-thumb{transform:scale(1.15)}
-.rng input:focus-visible{outline:2px solid var(--red);outline-offset:4px;border-radius:8px}
-.hint{font-size:13px;color:var(--grey)}
-.s-a{grid-column:span 3;background:linear-gradient(135deg,var(--red),var(--red-deep));color:#fff;display:flex;flex-direction:column;justify-content:center;gap:8px;box-shadow:0 24px 60px rgba(155,34,38,0.35)}
-.s-a::before{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.22),transparent 65%)}
-.s-a>*{position:relative}
-.s-a .s-num{color:#fff;font-size:clamp(56px,6vw,84px);letter-spacing:-0.05em}
-.s-a .s-lbl{color:rgba(255,255,255,0.82);font-size:15px}
-.s-a .s-lbl b{display:block;color:#fff;font-size:18px;line-height:1.25;letter-spacing:-0.01em;margin-bottom:4px}
-.s-alert{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#FBE3D6}
-.s-alert .pulse{color:#fff}
-.s-b{grid-column:1/-1;background:none;border:0;border-radius:0;padding:12px 0 0;overflow:visible;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.s-num{font-family:var(--display);font-size:clamp(30px,3.4vw,42px);font-weight:700;letter-spacing:-0.035em;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
-.s-lbl{font-size:14px;line-height:1.4;color:var(--grey)}
-.bars{display:flex;gap:5px;align-items:flex-end;height:56px;flex:none}
-.bars i{width:7px;border-radius:99px;background:var(--red);opacity:.85}
-.calc-foot{margin-top:20px;font-size:13px;color:var(--grey);max-width:760px}
-
-/* ---------- 4 · CÓMO FUNCIONA (stacking-card) ---------- */
-.how-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 40px;margin-bottom:40px}
-.how-head h2{font-size:clamp(40px,6vw,78px);line-height:1;max-width:720px}
-.how-head p{margin:0;font-size:19px;line-height:1.45;color:var(--grey-2);max-width:340px}
-.stack{display:flex;flex-direction:column;gap:28px}
-.scard{position:sticky;top:calc(104px + var(--n) * 22px);min-height:340px;border-radius:var(--r-xl);padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:minmax(120px,0.8fr) 2.2fr;gap:20px 48px;align-items:start;box-shadow:0 -10px 40px rgba(80,20,22,0.08);transform-origin:center top}
-.scard .num{font-family:var(--display);font-weight:700;letter-spacing:-0.05em;font-size:clamp(80px,11vw,150px);line-height:.82}
-.scard .eyebrow{margin-bottom:16px;display:block}
-.scard h3{font-size:clamp(28px,3.4vw,46px);line-height:1.05;letter-spacing:-0.035em;margin-bottom:16px}
-.scard .sc-word{font-size:clamp(44px,6vw,88px);line-height:.9;letter-spacing:-0.045em;margin:0;color:var(--ink)}
-.scard p{margin:0;font-size:18px;line-height:1.55;max-width:560px}
-.scard:nth-child(1){--n:0;background:#fff;border:1px solid var(--line)}
-.scard:nth-child(1) .num{color:var(--red)}
-.scard:nth-child(1) p{color:var(--grey-2)}
-.scard:nth-child(2){--n:1;background:var(--cream-3)}
-.scard:nth-child(2) .num{color:var(--red)}
-.scard:nth-child(2) p{color:var(--grey-2)}
-.scard:nth-child(3){--n:2;background:linear-gradient(135deg,var(--red),var(--red-deep));color:#fff}
-.scard:nth-child(3) .eyebrow{color:#FBE3D6}
-.scard:nth-child(3) .num{color:rgba(255,255,255,0.9)}
-.scard:nth-child(3) p{color:rgba(255,255,255,0.86)}
-@supports (animation-timeline:view()){
-  .scard:not(:last-child){animation:shrink linear both;animation-timeline:view();animation-range:exit-crossing 0% exit-crossing 100%}
-}
-@keyframes shrink{to{transform:scale(.92);filter:brightness(.94)}}
-
-/* ---------- 5 · SOLICITAR (pricing-overview) ---------- */
-.dk{position:relative;isolation:isolate;overflow:clip;color:#fff;background:radial-gradient(800px 500px at 90% 0%,rgba(155,34,38,0.42),transparent 60%),radial-gradient(700px 480px at 0% 100%,rgba(255,255,255,0.06),transparent 60%),linear-gradient(135deg,#1B1B1E,#0E0E10)}
-.dk .hl{background:linear-gradient(transparent 62%,rgba(155,34,38,0.95) 62%)}
-.dk a{color:#fff}
-.ask{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
-.ask-l{display:flex;flex-direction:column;gap:26px}
-.ask-l .eyebrow{color:var(--red-soft)}
-.ask-l h2{font-size:clamp(42px,6vw,82px);line-height:.98}
-.ask-l>p{margin:0;font-size:19px;line-height:1.55;color:rgba(255,255,255,0.78);max-width:620px}
-.chips{font-size:19px;font-weight:600;line-height:1.7}
-.chips .it{white-space:nowrap}
-.chips i{font-style:normal;font-weight:400;color:rgba(255,255,255,0.35);margin:0 4px 0 12px}
-.chips a{color:#fff;text-decoration:none;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
-.chips a:hover{color:var(--red-soft);border-color:var(--red-soft)}
-.offer{border-radius:var(--r-xl);padding:8px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.14)}
-.offer-in{border-radius:calc(var(--r-xl) - 9px);background:#fff;color:var(--ink);padding:6px}
-.offer-top{border-radius:calc(var(--r-xl) - 15px) calc(var(--r-xl) - 15px) 10px 10px;background:var(--cream-2);padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:14px}
-.offer-top .badge{align-self:flex-start;background:var(--red);color:#fff;font-size:11px;padding:6px 12px}
-.offer-top .badge .pulse{color:#fff}
-.offer-h{font-family:var(--display);font-weight:700;letter-spacing:-0.035em;font-size:clamp(30px,3.4vw,42px);line-height:1.04}
-.offer-h small{display:block;font-size:.62em;letter-spacing:-0.02em;color:var(--grey-2);font-weight:600;margin-top:8px}
-.offer .hl{background:linear-gradient(transparent 60%,var(--blush) 60%)}
-.offer p{margin:0;padding:18px clamp(18px,2.4vw,26px) 20px;font-size:16px;line-height:1.55;color:var(--grey)}
-
-/* ---------- 6 · MISIÓN (text-scroll-animation) ---------- */
-.mission{background:linear-gradient(135deg,var(--red),var(--red-deep));color:#fff;position:relative;overflow:clip}
-.mission::before{content:"";position:absolute;width:700px;height:700px;right:-200px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.14),transparent 65%)}
-.mission .wrap{position:relative;display:flex;flex-direction:column;gap:28px}
-.mission .eyebrow{color:#FBE3D6}
-.mission h2{font-size:clamp(38px,5.8vw,76px);line-height:1.04;max-width:980px}
-.mission h2 .w{display:inline-block}
-@supports (animation-timeline:view()){
-  .mission h2 .w{animation:tl linear both;animation-timeline:view();animation-range:entry calc(var(--k) * 2.2%) cover calc(18% + var(--k) * 2.2%)}
-}
-.rule{width:64px;height:2px;background:rgba(255,255,255,0.7)}
-.mission p{margin:0;font-size:21px;line-height:1.55;color:rgba(255,255,255,0.88);max-width:720px}
-
-/* ---------- 7 · PREGUNTAS (faq-minimilastic) ---------- */
-.faq{max-width:860px;margin:0 auto}
-.faq h2{font-size:clamp(34px,5vw,62px);line-height:1.05;text-align:center;margin-bottom:40px}
-.faq details{margin-bottom:12px;border-radius:var(--r-lg);background:var(--cream-2);border:1px solid rgba(29,29,31,0.06);transition:background .3s ease,box-shadow .3s ease}
-.faq details[open]{background:#fff;box-shadow:0 18px 50px rgba(80,20,22,0.08)}
-.faq summary{list-style:none;cursor:pointer;min-height:64px;padding:14px 14px 14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:19px;font-weight:600;letter-spacing:-0.01em}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary:focus-visible{outline:2px solid var(--red);outline-offset:2px;border-radius:var(--r-lg)}
-.plus{flex:none;width:42px;height:42px;border-radius:12px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--ink);transition:transform .3s ease,background .3s ease,color .3s ease}
-.faq details[open] .plus{transform:rotate(45deg);background:var(--red);color:#fff;border-color:var(--red)}
-.faq details p{margin:0;padding:0 24px 22px;font-size:17px;line-height:1.55;color:var(--grey)}
-
-/* ---------- 8 · CIERRE + PIE (footer-bold) ---------- */
-.foot{background:#fff;border-top:1px solid var(--line);overflow:clip}
-.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:40px 64px;padding:clamp(64px,8vw,104px) 0 48px}
-.foot-cta{max-width:560px;display:flex;flex-direction:column;gap:22px}
-.foot-cta h2{font-size:clamp(28px,3.4vw,42px);line-height:1.08;letter-spacing:-0.03em}
-.foot-cta .ig{align-self:flex-start;font-size:17px;font-weight:500;color:var(--ink);border-bottom:2px solid var(--ink);padding-bottom:3px}
-.foot-cta .ig:hover{color:var(--red);border-color:var(--red);text-decoration:none}
-.foot-cols{display:grid;grid-template-columns:repeat(2,auto);gap:24px 72px}
-.foot-cols p{margin:0 0 14px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#a1a1a6}
-.foot-cols nav,.foot-cols div>span{display:flex;flex-direction:column;gap:10px;font-size:15px;font-weight:500}
-.foot-cols a{color:var(--ink)}
-.giant{font-family:var(--display);font-weight:800;font-size:clamp(88px,19vw,250px);letter-spacing:-0.06em;line-height:.8;color:var(--red);opacity:.08;user-select:none;pointer-events:none;margin:0 0 -0.06em -0.04em;white-space:nowrap}
-.foot-bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;border-top:1px solid var(--line);padding:24px 0 32px;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#8e8e93;position:relative;background:rgba(255,255,255,0.6);backdrop-filter:blur(6px)}
-.foot-bar a{color:#8e8e93}.foot-bar a:hover{color:var(--red)}
-.foot-bar span{display:flex;gap:24px}
-
-/* ---------- móvil ---------- */
-@media (max-width:900px){
-  .bento,.stats{grid-template-columns:1fr}
-  .b-photo,.b-steps,.s-main,.s-ctrl,.s-a,.s-b{grid-column:auto;grid-row:auto}
-  .b-photo{min-height:480px}
-  .b-steps{grid-template-columns:1fr}
-  .b-steps .slide{grid-column:auto}
-  .steps4{grid-template-columns:1fr 1fr}
-  .s-main{min-height:0}
-  .ask{grid-template-columns:1fr}
-  .scard{grid-template-columns:1fr;min-height:0;top:calc(92px + var(--n) * 16px)}
-}
-@media (max-width:600px){
-  .nav{border-radius:24px;padding:8px 8px 8px 18px}
-  .nav .brand{order:1}
-  .nav-cta{order:2;padding:0 16px;min-height:42px}
-  .nav-links{order:3;width:100%;justify-content:space-between;gap:0 12px;padding:4px 10px 6px 0}
-  .hero-copy{padding-top:48px}
-  .steps4{grid-template-columns:1fr}
-  .device{padding:6px}.device-in{padding:16px}
-  .s-b{flex-direction:column;align-items:flex-start}
-  .foot-cols{grid-template-columns:1fr 1fr;gap:24px 32px}
-}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none !important;transition:none !important}
-  html{scroll-behavior:auto}
-}
-</style>
-<script src="/js/morphdom.min.js" defer></script>
-<script src="/js/dc-lite.js" defer></script>
-<script src="/js/index.js" defer></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/css/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Meridian", "url": "https://meridian-50y.pages.dev/", "description": "Agencia de crecimiento para médicos privados en Tijuana: instalamos el sistema que encuentra, contesta, agenda y trae de vuelta a sus pacientes.", "areaServed": {"@type": "City", "name": "Tijuana"}, "knowsLanguage": "es-MX", "logo": "https://meridian-50y.pages.dev/favicon.svg", "image": "https://meridian-50y.pages.dev/img/og.jpg", "sameAs": ["https://www.instagram.com/_meridianmarketing/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué cuenta como paciente nuevo?", "acceptedAnswer": {"@type": "Answer", "text": "[LEO DEFINE: alguien que nunca ha sido paciente de su clínica / cualquier paciente agendado a través del sistema]. Lo dejamos por escrito antes de empezar."}}, {"@type": "Question", "name": "¿Y si en 30 días no llega ninguno?", "acceptedAnswer": {"@type": "Answer", "text": "No nos debe nada. La instalación no tiene costo y la mensualidad empieza solo cuando llega el primer paciente nuevo a través del sistema."}}, {"@type": "Question", "name": "¿Quién le contesta a mis pacientes?", "acceptedAnswer": {"@type": "Answer", "text": "Su clínica, con su nombre. La respuesta automática sale a nombre de su clínica y su equipo da el seguimiento. Nunca damos consejo médico: las preguntas clínicas las responde usted o su equipo."}}, {"@type": "Question", "name": "¿Qué pasa con los datos de mis pacientes?", "acceptedAnswer": {"@type": "Answer", "text": "Los datos de sus pacientes son de su clínica. Los tratamos conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP) y a nuestro aviso de privacidad."}}, {"@type": "Question", "name": "¿Ya tengo agencia o recepcionista?", "acceptedAnswer": {"@type": "Answer", "text": "No reemplazamos a nadie. Su recepción contesta mejor con respuesta automática, recordatorios y agenda en línea, y su agencia puede seguir con lo suyo. En el diagnóstico revisamos juntos qué hace cada quien."}}, {"@type": "Question", "name": "¿Cuánto cuesta?", "acceptedAnswer": {"@type": "Answer", "text": "La instalación no tiene costo. La mensualidad es de [PRICE] y se la damos por escrito en el diagnóstico, antes de que decida nada."}}, {"@type": "Question", "name": "¿De quién son los activos?", "acceptedAnswer": {"@type": "Answer", "text": "De la clínica: su ficha de Google, sus reseñas, su página, sus contactos y sus cuentas. Si un día deja de trabajar con nosotros, todo se queda con usted."}}]}</script>
+<script>document.documentElement.className='js'</script>
 </head>
 <body>
-<template id="dc-tpl">
-<div>
-
-<!-- 1 · HERO · adaptado de UI Layouts "hero-digital-success" -->
-<header class="hero">
-<nav class="nav tl" style="--i:0" aria-label="Principal">
-<a class="brand" href="/" style="text-decoration:none"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="#9B2226" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="16" r="11" stroke-width="1.6"></circle><ellipse cx="16" cy="16" rx="14.500" ry="5.500" transform="rotate(-22 16 16)" stroke-width="1.6"></ellipse><path d="M13 3l6 26M4 16h24" stroke-width="1" opacity="0.85"></path></svg>Meridian</a>
-<div class="nav-links"><a href="/calculadora">Calculadora</a><a href="/metodologia">Metodología</a><a href="/demo">Demo</a></div>
-<a class="nav-cta" aria-label="Instagram" href="https://ig.me/m/_meridianmarketing"><span class="pulse" aria-hidden="true"></span>Instagram</a>
-</nav>
-
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Meridian, inicio"><svg viewBox="0 0 32 32" fill="none" stroke="#9B2226" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="16" r="11" stroke-width="2"/><ellipse cx="16" cy="16" rx="14.5" ry="5.5" transform="rotate(-22 16 16)" stroke-width="2"/><path d="M13 3l6 26M4 16h24" stroke-width="1.4" opacity=".85"/></svg><span>Meridian</span></a>
+    <ul class="nav-links"><li><a href="/metodologia">Metodología</a></li><li><a href="/calculadora">Calculadora</a></li><li><a href="/investigaciones">Investigaciones</a></li></ul>
+    <details class="menu"><summary>Menú</summary><ul><li><a href="/metodologia">Metodología</a></li><li><a href="/calculadora">Calculadora</a></li><li><a href="/investigaciones">Investigaciones</a></li></ul></details>
+    <a class="btn sm" href="#agenda"><span class="long">Agende su diagnóstico de 15 minutos</span><span class="short">Diagnóstico 15 min</span></a>
+  </div>
 </header>
+<main id="main">
 
-<!-- 2 · PARA QUIÉN / QUÉ RECIBES / QUÉ SIGUE · adaptado de UI Layouts "feature-bento" -->
-<section id="resumen" class="sec" style="padding-top:clamp(32px,4vw,56px)">
-<div class="wrap bento">
-<div class="card b-photo reveal">
-<img src="/img/doctora-tijuana.jpg" alt="Doctora en su consultorio en Tijuana revisando mensajes en su teléfono, con el Arco de Tijuana al fondo">
-<div>
-<span class="badge"><span class="pulse" aria-hidden="true"></span>Para quién es</span>
-<h3>Clínicas privadas que reciben más mensajes de los que alcanzan a contestar.</h3>
-<p>Dentistas, cirujanos, dermatólogos, bariatras y clínicas estéticas en Tijuana y Baja California que consiguen pacientes por WhatsApp, Instagram o Google, y saben que se les escapan.</p>
-</div>
-</div>
-<div class="b-list reveal"><h3>Qué recibes</h3></div>
-<div class="b-demo reveal"><div class="device"><div class="device-in">
-<div style="font-size:13px;color:#6E6E73;font-weight:500;display:flex;justify-content:space-between;gap:12px"><span>De {{channel}} a Ingreso en 4 pasos</span></div>
-<div aria-hidden="true" style="display:flex;gap:8px;margin-bottom:4px">
-<sc-for list="{{rail}}" as="r" hint-placeholder-count="4"><div style="flex:1;display:flex;flex-direction:column;gap:6px"><div style="{{r.bar}}"></div><div style="{{r.text}}">{{r.label}}</div></div></sc-for>
-</div>
-<div style="display:flex;flex-direction:column;opacity:{{chatOpacity}};max-height:{{chatMax}}px;overflow:hidden;transition:opacity .5s ease,max-height .7s ease;min-height:{{chatMin}}px">
-<div aria-hidden="true" style="flex:1;display:flex;flex-direction:column;border:1px solid rgba(0,0,0,0.08);border-radius:4px;overflow:hidden;background:{{appBg}}">
-<div style="display:flex;align-items:center;gap:10px;padding:10px 12px;background:{{hdBg}};border-bottom:1px solid {{hdLine}};color:{{hdFg}}">
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="{{hdFg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg>
-<div style="{{ringStyle}}"><div style="width:34px;height:34px;border-radius:50%;background:{{avBg}};color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700">{{contactInit}}</div></div>
-<div style="line-height:1.2"><div style="font-size:15px;font-weight:600">{{contactName}}</div><div style="font-size:12px;color:{{hdSub}}">{{contactStatus}}</div></div>
-</div>
-<div style="flex:1;min-height:{{bodyMin}}px;padding:14px 12px;display:flex;flex-direction:column;gap:6px;background:{{bodyBg}}">
-<sc-if value="{{ctxWA}}" hint-placeholder-val="{{false}}"><div class="pop" style="align-self:center;background:#182229;color:#a1afb6;font-size:12px;padding:4px 10px;border-radius:6px;margin-bottom:6px">HOY</div></sc-if>
-<sc-if value="{{ctxIG}}" hint-placeholder-val="{{false}}"><div class="pop" style="align-self:flex-start;max-width:250px;margin-bottom:4px">
-<div style="font-size:12px;color:#a8a8a8;margin-bottom:6px">Respondió a una publicación de tu clínica</div>
-<div style="border:1px solid #262626;border-radius:12px;overflow:hidden;background:#121212;color:#f5f5f5">
-<div style="display:flex;gap:8px;align-items:center;padding:8px 10px"><div style="width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#6a5cff,#c13584)"></div><span style="font-size:13px;font-weight:600">tuclinica</span></div>
-<div style="height:140px;background:linear-gradient(135deg,#12354a,#1f6f8b 60%,#3aa9a0);padding:14px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px"><div style="font-size:21px;font-weight:700;line-height:1.05;color:#fff">Manga gástrica</div><div style="font-size:12px;color:#ffffff">Valoración por videollamada</div></div>
-</div></div></sc-if>
-<sc-if value="{{ctxFB}}" hint-placeholder-val="{{false}}"><div class="pop" style="align-self:center;width:100%;max-width:300px;margin-bottom:6px">
-<div style="font-size:12px;color:#b0b3b8;text-align:center;margin-bottom:6px">Roberto empezó la conversación desde tu anuncio</div>
-<div style="background:#242526;border:1px solid #3e4042;border-radius:8px;overflow:hidden;color:#e4e6eb">
-<div style="padding:8px 12px;font-size:12px;color:#b0b3b8">Anuncio · Patrocinado · tu clínica</div>
-<div style="height:110px;background:linear-gradient(135deg,#1c3b8a,#3d7bf0);padding:14px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px"><div style="font-size:20px;font-weight:700;line-height:1.05;color:#fff">Dolor de rodilla</div><div style="font-size:12px;color:#ffffff">Valoración con especialista</div></div>
-<div style="padding:8px 12px;font-size:13px;font-weight:600">Agenda tu valoración</div>
-</div></div></sc-if>
-<sc-for list="{{items}}" as="m" hint-placeholder-count="3">
-<div style="display:contents">
-<sc-if value="{{m.isP}}" hint-placeholder-val="{{true}}"><div class="pop" style="{{m.style}}"><span>{{m.text}}</span><sc-if value="{{m.waMeta}}" hint-placeholder-val="{{false}}"><span style="float:right;margin:6px 0 0 10px;font-size:11px;color:#a1afb6">{{m.time}}</span></sc-if></div></sc-if>
-<sc-if value="{{m.isC}}" hint-placeholder-val="{{false}}"><div class="pop" style="{{m.style}}"><span>{{m.text}}</span><sc-if value="{{m.waMeta}}" hint-placeholder-val="{{false}}"><span style="float:right;margin:6px 0 0 10px;font-size:11px;color:#a1afb6">{{m.time}} <span style="color:#53bdeb">✓✓</span></span></sc-if></div></sc-if>
-<sc-if value="{{m.isT}}" hint-placeholder-val="{{false}}"><div class="pop" style="{{m.style}}"><span class="dot"></span><span class="dot" style="animation-delay:.15s"></span><span class="dot" style="animation-delay:.3s"></span></div></sc-if>
-</div>
-</sc-for>
-</div>
-<div style="padding:8px 12px;background:{{hdBg}};border-top:1px solid {{hdLine}}"><div style="border:1px solid {{inLine}};background:{{inBg}};border-radius:980px;padding:9px 16px;font-size:14px;color:{{inFg}}">{{inText}}</div></div>
-</div>
-</div>
-
-<sc-if value="{{showBookingSimple}}" hint-placeholder-val="{{false}}">
-<div class="card-in" style="background:#ffffff;color:#1d1d1f;border-radius:4px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,0.45)">
-<div style="background:{{accent}};color:#fff;padding:10px 20px;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;letter-spacing:0.06em"><span>{{bkDay}}</span><span style="display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>CITA CONFIRMADA</span></div>
-<div style="padding:20px;display:flex;gap:20px;align-items:center;flex-wrap:wrap">
-<div style="font-size:56px;font-weight:700;letter-spacing:-0.04em;line-height:1">{{bkTime}}</div>
-<div style="flex:1 1 180px"><div style="font-size:17px;font-weight:600">{{bkTitle}}</div><div style="font-size:14px;color:#6E6E73;margin-top:2px">{{bkWho}}</div></div>
-</div>
-<div style="border-top:1px dashed #6E6E73;padding:12px 20px;font-size:14px;color:#6E6E73">{{bkNote}}</div>
-</div>
-</sc-if>
-
-<sc-if value="{{showAgenda}}" hint-placeholder-val="{{false}}">
-<div class="card-in" style="background:#ffffff;color:#1d1d1f;border-radius:4px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,0.45)">
-<div style="padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:8px 12px;flex-wrap:wrap;border-bottom:1px solid #e3e3e8;background:#f5f7fb"><div style="font-size:15px;font-weight:600">Agenda · martes 10 de noviembre</div><div style="font-size:13px;color:#6E6E73">Agenda de tu clínica</div></div>
-<div style="display:flex;border-bottom:1px solid #e3e3e8"><div style="flex:none;width:72px;padding:14px 0 0 20px;font-size:13px;color:#6E6E73;box-sizing:border-box">3:00 pm</div><div style="flex:1;padding:8px 12px"><div style="border:1px dashed #6E6E73;border-radius:4px;padding:10px 12px;font-size:13px;color:#6E6E73">Horario disponible</div></div></div>
-<div style="display:flex;border-bottom:1px solid #e3e3e8"><div style="flex:none;width:72px;padding:18px 0 0 20px;font-size:13px;color:#6E6E73;box-sizing:border-box">4:00 pm</div>
-<div style="flex:1;padding:8px 12px"><div style="background:{{agBg}};color:{{agFg}};border-radius:4px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;transition:background .5s ease">
-<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><span style="font-size:16px;font-weight:600">María F. · Valoración bariátrica</span><span style="background:{{agBadgeBg}};color:#ffffff;font-size:12px;font-weight:600;padding:3px 10px;border-radius:980px">{{agStatus}}</span></div>
-<div style="font-size:13px">Videollamada · 30 min · Paciente nueva · vía Instagram</div></div></div></div>
-<div style="display:flex"><div style="flex:none;width:72px;padding:18px 0 0 20px;font-size:13px;color:#6E6E73;box-sizing:border-box">5:00 pm</div><div style="flex:1;padding:8px 12px"><div style="background:#eef0f4;color:#6E6E73;border-radius:4px;padding:12px 14px;font-size:14px">Carlos T. · Seguimiento posoperatorio</div></div></div>
-<sc-if value="{{agVisit}}" hint-placeholder-val="{{false}}"><div style="border-top:1px dashed #6E6E73;padding:12px 20px;font-size:14px;color:#9B2226;font-weight:600">Videollamada realizada. Siguiente paso: cirugía programada para la próxima semana.</div></sc-if>
-</div>
-</sc-if>
-
-<sc-if value="{{showVisitSimple}}" hint-placeholder-val="{{false}}">
-<div class="card-in" style="background:#ffffff;color:#1d1d1f;border-radius:4px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,0.45)">
-<div style="background:#1d1d1f;color:#fff;padding:10px 20px;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;letter-spacing:0.06em"><span>{{vsBanner}}</span><span style="display:flex;align-items:center;gap:8px"><span class="dot" style="background:#1E8E3E"></span>EN CONSULTA</span></div>
-<div style="padding:20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap">
-<div style="width:56px;height:56px;border-radius:50%;background:#FFFFFF;color:#9B2226;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:700">{{vsInit}}</div>
-<div style="flex:1 1 180px"><div style="font-size:19px;font-weight:600;letter-spacing:-0.01em">{{vsTitle}}</div><div style="font-size:14px;color:#6E6E73;margin-top:2px">{{vsSub}}</div></div>
-</div>
-<div style="border-top:1px dashed #6E6E73;padding:12px 20px;font-size:14px;color:#6E6E73">{{vsFoot}}</div>
-</div>
-</sc-if>
-
-<sc-if value="{{showMoney}}" hint-placeholder-val="{{false}}">
-<div class="card-in" style="background:linear-gradient(135deg,#2A2A2D,#111113);color:#ffffff;border-radius:4px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,0.45)">
-<div style="padding:10px 20px;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;letter-spacing:0.06em;border-bottom:1px solid rgba(0,0,0,0.125)"><span>INGRESO DE ESTE PACIENTE</span><span>{{mCur}}</span></div>
-<div style="padding:24px 20px 20px;display:flex;flex-direction:column;gap:6px">
-<div style="font-size:clamp(52px,9vw,80px);font-weight:700;letter-spacing:-0.04em;line-height:1">+${{moneyText}}</div>
-<div style="font-size:19px;font-weight:600;letter-spacing:-0.01em">{{mCaption}}</div>
-</div>
-<div style="border-top:1px dashed rgba(255,255,255,0.45);padding:12px 20px;font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><span>Ejemplo ilustrativo con ${{mAmountText}} {{mCur}} por paciente</span></div>
-</div>
-</sc-if>
-</div></div></div>
-</div>
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Agencia de crecimiento para médicos · Tijuana</span>
+    <h1>Deje de buscar pacientes. Empiece a buscar contador.</h1>
+    <p class="lede">Más pacientes, mejores pacientes y ninguno sin respuesta. Instalación sin costo: paga cuando llegue el primer paciente nuevo.</p>
+    <div class="cta-row"><a class="btn" href="#agenda">Agende su diagnóstico de 15 minutos <span class="arr" aria-hidden="true">→</span></a><span class="cue"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg> 15 minutos, por videollamada</span></div>
+    <div class="proof">
+      <span class="k">Lo medimos</span>
+      <p>Le escribimos a 26 clínicas de Tijuana a las 8 pm, como pacientes. 19 no contestaron en ese momento o tenían el enlace de WhatsApp roto. <a class="link" href="/investigaciones/clinicas-tijuana-8pm">Ver el estudio</a></p>
+    </div>
+    <div class="tools" aria-label="Herramientas que instalamos y operamos">
+      <span class="k">Herramientas que instalamos y operamos</span>
+      <span>GoHighLevel</span><span>Google Business Profile</span><span>Meta</span><span>Claude</span>
+    </div>
+  </div>
 </section>
 
-<!-- 3 · CALCULADORA · adaptado de UI Layouts "stats-bento" y "range-slider" -->
-<section id="calc" class="sec" style="padding-top:clamp(24px,3vw,48px)">
-<div class="wrap">
-<div class="sec-head reveal">
-<div class="eyebrow">Empieza con tus propios números</div>
-<h2>Cada mensaje sin cita es un paciente que se fue con otra clínica.</h2>
-</div>
-<div class="stats">
-<div class="card s-main reveal">
-<span class="badge">Hoy dejas ir cada mes, en promedio</span>
-<div class="s-big">${{lostPesos}}</div>
-<p>pesos: <b>{{lost}}</b> mensajes sin cita, por lo que deja un paciente, por tu tasa actual.</p>
-</div>
-<div class="card s-ctrl reveal">
-<div class="rng"><label for="v"><span>Lo que deja un paciente nuevo</span><span>${{valueText}} MXN</span></label>
-<input id="v" type="range" min="1000" max="100000" step="1000" value="{{value}}" onInput="{{setValue}}" style="--f:{{fValue}}%;accent-color:{{accent}}"></div>
-<div class="rng"><label for="q"><span>Mensajes que recibes al mes</span><span>{{inquiries}}</span></label>
-<input id="q" type="range" min="10" max="600" step="10" value="{{inquiries}}" onInput="{{setInquiries}}" style="--f:{{fInq}}%;accent-color:{{accent}}"></div>
-<div class="rng"><label for="r"><span>Los que terminan agendando</span><span>{{rate}}%</span></label>
-<input id="r" type="range" min="5" max="90" step="5" value="{{rate}}" onInput="{{setRate}}" style="--f:{{fRate}}%;accent-color:{{accent}}"></div>
-<div class="hint">Ajusta los tres con tus cifras reales.</div>
-</div>
-<div class="card s-a reveal">
-<span class="s-alert"><span class="pulse" aria-hidden="true"></span>Este mes</span>
-<div class="s-num">{{lost}}</div>
-<div class="s-lbl"><b>pacientes te escribieron y no agendaron.</b> Cada uno es un ingreso que hoy se lleva otra clínica.</div>
-</div>
-<div class="card s-b reveal">
-<div>
-<div class="s-lbl">Y cada 10 puntos más de pacientes agendados valen</div>
-<div class="s-num" style="margin:6px 0">${{gain}}</div>
-<div class="s-lbl">pesos al año.</div>
-</div>
-<div class="bars" aria-hidden="true"><i style="height:22%"></i><i style="height:30%"></i><i style="height:26%"></i><i style="height:40%"></i><i style="height:48%"></i><i style="height:44%"></i><i style="height:60%"></i><i style="height:68%"></i><i style="height:80%"></i><i style="height:100%"></i></div>
-</div>
-</div>
-<div class="calc-foot">Aritmética simple con tus números. Tu cifra real la medimos y te la mostramos cada mes.</div>
-</div>
+<section class="section" id="no-funciono" aria-labelledby="h-nf">
+  <div class="wrap">
+    <div class="head rv"><h2 id="h-nf">Lo que ya le vendieron y no funcionó.</h2></div>
+    <div class="tiles">
+      <article class="tile rv">
+        <div class="mock" aria-hidden="true"><div class="m-col"><div class="m-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="m-grid-meta"><span>♡ Me gusta</span><span>Citas: —</span></div></div></div>
+        <div class="cap"><h3>Posts bonitos, sin pacientes.</h3><p>Muchos me gusta. Ninguna cita.</p></div>
+      </article>
+      <article class="tile rv">
+        <div class="mock" aria-hidden="true"><div class="m-col"><div class="m-ad"><div class="h"><i></i><span>Patrocinado</span></div><div class="img"></div><div class="b">Enviar mensaje</div></div><div class="m-err"><b>Enlace no válido</b>Este número no está disponible.</div></div></div>
+        <div class="cap"><h3>Anuncios que llevan a un WhatsApp roto.</h3><p>Pagó por el clic. El paciente no pudo escribir.</p></div>
+      </article>
+      <article class="tile rv">
+        <div class="mock" aria-hidden="true"><div class="m-browser"><div class="bar"><i></i><i></i><i></i><span></span></div><div class="pg"><i></i><i></i><i></i><i></i></div><div class="cnt"><span>Visitas</span><span>—</span></div></div></div>
+        <div class="cap"><h3>Una página que nadie visita.</h3><p>Bonita, cara y sin tráfico.</p></div>
+      </article>
+      <article class="tile rv">
+        <div class="mock" aria-hidden="true"><div class="m-gbp"><div class="t">Clínica en Tijuana</div><div class="s">Consultorio médico</div><div class="st"><i></i><i></i><i></i><i></i><i></i></div><div class="claim"><span>¿Es el propietario?</span><b>Reclamar</b></div></div></div>
+        <div class="cap"><h3>Un perfil de Google sin reclamar.</h3><p>Lo primero que ve el paciente, sin dueño.</p></div>
+      </article>
+    </div>
+  </div>
 </section>
 
-<!-- 4 · CÓMO FUNCIONA · adaptado de UI Layouts "stacking-card" -->
-<section id="metodo" class="sec" style="padding-top:clamp(24px,3vw,48px)">
-<div class="wrap">
-<div class="how-head reveal"><h2>Tres cosas deciden si el paciente llega.</h2>
-<p>Nos encargamos de las tres. Tú sigues atendiendo pacientes. <a href="/metodologia">Ver la metodología a 12 meses &#8250;</a></p></div>
-<div class="stack">
-<article class="scard"><div class="num">01</div><div><h3 class="sc-word">Atraemos</h3></div></article>
-<article class="scard"><div class="num">02</div><div><h3 class="sc-word">Respondemos</h3></div></article>
-<article class="scard"><div class="num">03</div><div><span class="eyebrow">Agendamos</span><h3>Cita confirmada y recordatorio enviado.</h3><p>Y seguimiento a quien no respondió, para que menos pacientes se pierdan en el camino.</p></div></article>
-</div>
-</div>
+<section class="section turn on-dark" aria-label="El punto de quiebre">
+  <div class="wrap"><h2 class="rv">El paciente ya lo encontró. <span>Lo perdió en lo que vino después.</span></h2></div>
 </section>
 
-<!-- 5 · SOLICITAR · adaptado de UI Layouts "pricing-overview" -->
-<section id="solicitar" class="sec dk">
-<div class="wrap ask">
-<div class="ask-l reveal">
-<div class="eyebrow">Tu demo gratis</div>
-<h2>Mira a Meridian trabajando para tu clínica.</h2>
-<p>En un día hábil te mandamos por WhatsApp el diagnóstico de tu Instagram, cómo le contestaríamos a un paciente de tu especialidad y qué haríamos la primera semana. Todo antes de que decidas nada.</p>
-<div style="display:flex;flex-direction:column;gap:14px">
-<div style="font-size:17px;font-weight:600">Empieza aquí: ¿qué tipo de clínica tienes?</div>
-<div class="chips"><span class="it"><a href="/demo">Dental</a><i aria-hidden="true">|</i></span> <span class="it"><a href="/demo">Cirugía estética</a><i aria-hidden="true">|</i></span> <span class="it"><a href="/demo">Cirugía bariátrica</a><i aria-hidden="true">|</i></span> <span class="it"><a href="/demo">Dermatología</a><i aria-hidden="true">|</i></span> <span class="it"><a href="/demo">Ortopedia</a><i aria-hidden="true">|</i></span> <span class="it"><a href="/demo">Otra especialidad</a></span></div>
-<div style="font-size:15px;color:rgba(255,255,255,0.78)">3 secciones, 4 minutos.</div>
-</div>
-</div>
-<div class="offer reveal"><div class="offer-in">
-<div class="offer-top">
-<span class="badge"><span class="pulse" aria-hidden="true"></span>Solo las primeras 10 clínicas</span>
-<div class="offer-h"><span class="hl">Primer mes gratis.</span><small>El segundo, con 30% de descuento.</small></div>
-</div>
-<p>Si no te convence, cancelas antes de que termine el primer mes y no pagas nada. Somos nuevos y lo decimos: queremos 10 clínicas que crezcan con nosotros, y por eso les damos este precio.</p>
+<section class="section funnel" id="embudo" aria-labelledby="h-emb" data-funnel>
+  <!-- [funnel.mp4]: si se graba un video del embudo, colóquelo en /img/funnel.mp4 y sustituya el SVG por <video muted playsinline loop>. -->
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">El embudo</span>
+      <h2 id="h-emb">Seis etapas entre el primer clic y su agenda.</h2>
+      <p class="lede">En cada etapa se puede escapar un paciente. Primero le mostramos dónde. Después, cómo lo cerramos.</p>
+    </div>
+    <div class="f-grid">
+      <div class="f-visual" aria-hidden="false">
+        <svg viewBox="0 0 520 600" role="img" aria-labelledby="fl-t fl-d"><title id="fl-t">El embudo de seis etapas</title><desc id="fl-d">Seis capas: le encuentran, le creen, le escriben, le contestan, llega a la cita, vuelve y recomienda. Cada etapa puede tener una fuga. Cuando se sellan las seis, el flujo completo llega a su agenda.</desc>
+<g class="fl-g is-sealed" data-i="0">
+<polygon class="fl-layer" points="190,40 510,40 495,96 205,96"/>
+<path class="fl-seal" d="M190,40 L205,96 M510,40 L495,96"/>
+<path class="fl-crack" d="M199.5,54 l-6,6 l5,5 l-7,7 l4,4"/>
+<path class="fl-crack" d="M500.5,58 l6,5 l-4,6 l7,6"/>
+<circle class="fl-drip" cx="188" cy="80" r="2.6" style="animation-delay:0.00s"/>
+<circle class="fl-drip" cx="184" cy="92" r="2" style="animation-delay:0.45s"/>
+<circle class="fl-drip" cx="514" cy="84" r="2.6" style="animation-delay:0.90s"/>
+<text class="fl-num" x="176" y="60" text-anchor="end">01</text>
+<text class="fl-label" x="176" y="78" text-anchor="end">Le encuentran</text>
+<text class="fl-leaktext" x="176" y="94" text-anchor="end">fuga</text>
+<text class="fl-sealtext" x="176" y="94" text-anchor="end">sellada</text>
+</g>
+<g class="fl-g is-sealed" data-i="1">
+<polygon class="fl-layer" points="205,120 495,120 480,176 220,176"/>
+<path class="fl-seal" d="M205,120 L220,176 M495,120 L480,176"/>
+<path class="fl-crack" d="M214.5,134 l-6,6 l5,5 l-7,7 l4,4"/>
+<path class="fl-crack" d="M485.5,138 l6,5 l-4,6 l7,6"/>
+<circle class="fl-drip" cx="202" cy="160" r="2.6" style="animation-delay:0.00s"/>
+<circle class="fl-drip" cx="198" cy="172" r="2" style="animation-delay:0.45s"/>
+<circle class="fl-drip" cx="500" cy="164" r="2.6" style="animation-delay:0.90s"/>
+<text class="fl-num" x="176" y="140" text-anchor="end">02</text>
+<text class="fl-label" x="176" y="158" text-anchor="end">Le creen</text>
+<text class="fl-leaktext" x="176" y="174" text-anchor="end">fuga</text>
+<text class="fl-sealtext" x="176" y="174" text-anchor="end">sellada</text>
+</g>
+<g class="fl-g is-sealed" data-i="2">
+<polygon class="fl-layer" points="220,200 480,200 465,256 235,256"/>
+<path class="fl-seal" d="M220,200 L235,256 M480,200 L465,256"/>
+<path class="fl-crack" d="M229.5,214 l-6,6 l5,5 l-7,7 l4,4"/>
+<path class="fl-crack" d="M470.5,218 l6,5 l-4,6 l7,6"/>
+<circle class="fl-drip" cx="218" cy="240" r="2.6" style="animation-delay:0.00s"/>
+<circle class="fl-drip" cx="214" cy="252" r="2" style="animation-delay:0.45s"/>
+<circle class="fl-drip" cx="484" cy="244" r="2.6" style="animation-delay:0.90s"/>
+<text class="fl-num" x="176" y="220" text-anchor="end">03</text>
+<text class="fl-label" x="176" y="238" text-anchor="end">Le escriben</text>
+<text class="fl-leaktext" x="176" y="254" text-anchor="end">fuga</text>
+<text class="fl-sealtext" x="176" y="254" text-anchor="end">sellada</text>
+</g>
+<g class="fl-g is-sealed" data-i="3">
+<polygon class="fl-layer" points="235,280 465,280 450,336 250,336"/>
+<path class="fl-seal" d="M235,280 L250,336 M465,280 L450,336"/>
+<path class="fl-crack" d="M244.5,294 l-6,6 l5,5 l-7,7 l4,4"/>
+<path class="fl-crack" d="M455.5,298 l6,5 l-4,6 l7,6"/>
+<circle class="fl-drip" cx="232" cy="320" r="2.6" style="animation-delay:0.00s"/>
+<circle class="fl-drip" cx="228" cy="332" r="2" style="animation-delay:0.45s"/>
+<circle class="fl-drip" cx="470" cy="324" r="2.6" style="animation-delay:0.90s"/>
+<text class="fl-num" x="176" y="300" text-anchor="end">04</text>
+<text class="fl-label" x="176" y="318" text-anchor="end">Le contestan</text>
+<text class="fl-leaktext" x="176" y="334" text-anchor="end">fuga</text>
+<text class="fl-sealtext" x="176" y="334" text-anchor="end">sellada</text>
+</g>
+<g class="fl-g is-sealed" data-i="4">
+<polygon class="fl-layer" points="250,360 450,360 435,416 265,416"/>
+<path class="fl-seal" d="M250,360 L265,416 M450,360 L435,416"/>
+<path class="fl-crack" d="M259.5,374 l-6,6 l5,5 l-7,7 l4,4"/>
+<path class="fl-crack" d="M440.5,378 l6,5 l-4,6 l7,6"/>
+<circle class="fl-drip" cx="248" cy="400" r="2.6" style="animation-delay:0.00s"/>
+<circle class="fl-drip" cx="244" cy="412" r="2" style="animation-delay:0.45s"/>
+<circle class="fl-drip" cx="454" cy="404" r="2.6" style="animation-delay:0.90s"/>
+<text class="fl-num" x="176" y="380" text-anchor="end">05</text>
+<text class="fl-label" x="176" y="398" text-anchor="end">Llega a la cita</text>
+<text class="fl-leaktext" x="176" y="414" text-anchor="end">fuga</text>
+<text class="fl-sealtext" x="176" y="414" text-anchor="end">sellada</text>
+</g>
+<g class="fl-g is-sealed" data-i="5">
+<polygon class="fl-layer" points="265,440 435,440 420,496 280,496"/>
+<path class="fl-seal" d="M265,440 L280,496 M435,440 L420,496"/>
+<path class="fl-crack" d="M274.5,454 l-6,6 l5,5 l-7,7 l4,4"/>
+<path class="fl-crack" d="M425.5,458 l6,5 l-4,6 l7,6"/>
+<circle class="fl-drip" cx="262" cy="480" r="2.6" style="animation-delay:0.00s"/>
+<circle class="fl-drip" cx="258" cy="492" r="2" style="animation-delay:0.45s"/>
+<circle class="fl-drip" cx="440" cy="484" r="2.6" style="animation-delay:0.90s"/>
+<text class="fl-num" x="176" y="460" text-anchor="end">06</text>
+<text class="fl-label" x="176" y="478" text-anchor="end">Vuelve y recomienda</text>
+<text class="fl-leaktext" x="176" y="494" text-anchor="end">fuga</text>
+<text class="fl-sealtext" x="176" y="494" text-anchor="end">sellada</text>
+</g>
+<rect class="fl-stream" x="308.0" y="0" width="84" height="68"/>
+<rect class="fl-stream" x="308.0" y="68" width="84" height="80"/>
+<rect class="fl-stream" x="308.0" y="148" width="84" height="80"/>
+<rect class="fl-stream" x="308.0" y="228" width="84" height="80"/>
+<rect class="fl-stream" x="308.0" y="308" width="84" height="80"/>
+<rect class="fl-stream" x="308.0" y="388" width="84" height="80"/>
+<rect class="fl-stream" x="308.0" y="468" width="84" height="56"/>
+<path class="fl-flow" d="M350,0 V524" stroke="#1662C4" stroke-width="2"/>
+<rect class="fl-agenda" x="240" y="524" width="220" height="52"/><text class="fl-agenda-t" x="350" y="555" text-anchor="middle">SU AGENDA</text>
+</svg>
+        <div class="f-status" data-fstatus><span>Las seis etapas, selladas</span></div>
+      </div>
+      <div class="f-steps">
+        <p class="f-phase">Hoy</p>
+        <h3 class="f-phase-title">Dónde se le escapan los pacientes.</h3>
+        <ol style="list-style:none;padding:0;margin:0">
+          <li class="f-step leak" data-k="1"><span class="n">01 · Le encuentran</span><h3>Su ficha de Google está sin reclamar.</h3><span class="tag">Fuga</span></li><li class="f-step leak" data-k="2"><span class="n">02 · Le creen</span><h3>Pocas reseñas, o reseñas sin responder.</h3><span class="tag">Fuga</span></li><li class="f-step leak" data-k="3"><span class="n">03 · Le escriben</span><h3>El enlace de WhatsApp está roto y no hay forma de agendar.</h3><span class="tag">Fuga</span></li><li class="f-step leak" data-k="4"><span class="n">04 · Le contestan</span><h3>Los mensajes se quedan sin respuesta por horas.</h3><span class="tag">Fuga</span></li><li class="f-step leak" data-k="5"><span class="n">05 · Llega a la cita</span><h3>Pacientes que agendan y no llegan.</h3><span class="tag">Fuga</span></li><li class="f-step leak" data-k="6"><span class="n">06 · Vuelve y recomienda</span><h3>Pacientes que nunca vuelven.</h3><span class="tag">Fuga</span></li>
+        </ol>
+        <div class="f-break" aria-hidden="true"></div>
+        <p class="f-phase">Con Meridian</p>
+        <h3 class="f-phase-title">Cómo cerramos cada fuga.</h3>
+        <ol style="list-style:none;padding:0;margin:0">
+          <li class="f-step fix" data-k="7"><span class="n">01 · Le encuentran</span><h3>Reclamamos su ficha de Google y la completamos.</h3><span class="tag">Sellada</span></li><li class="f-step fix" data-k="8"><span class="n">02 · Le creen</span><h3>Instalamos un sistema automático de reseñas.</h3><span class="tag">Sellada</span></li><li class="f-step fix" data-k="9"><span class="n">03 · Le escriben</span><h3>Botones probados y agenda en línea las 24 horas, los 7 días.</h3><span class="tag">Sellada</span></li><li class="f-step fix" data-k="10"><span class="n">04 · Le contestan</span><h3>Respuesta automática al instante, humana en menos de 5 minutos y un mensaje automático a cada llamada perdida.</h3><span class="tag">Sellada</span></li><li class="f-step fix" data-k="11"><span class="n">05 · Llega a la cita</span><h3>Recordatorios 48 h y 2 h antes de la cita, y rescate el mismo día.</h3><span class="tag">Sellada</span></li><li class="f-step fix" data-k="12"><span class="n">06 · Vuelve y recomienda</span><h3>Reactivación de pacientes, reseñas y referidos.</h3><span class="tag">Sellada</span></li>
+        </ol>
+      </div>
+    </div>
+    <div class="cta-row" style="justify-content:center;margin-top:56px"><a class="btn" href="#agenda">Agende su diagnóstico de 15 minutos <span class="arr" aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
+<section class="section" id="etapa-4" aria-labelledby="h-e4">
+  <div class="wrap demo4">
+    <div class="rv">
+      <span class="eyebrow">Etapa 4 · Le contestan</span>
+      <h2 id="h-e4">Un mensaje a las 8 pm, contestado al instante.</h2>
+      <p class="lede" style="margin-top:20px">Así se ve la etapa 4 instalada. El paciente recibe respuesta en segundos, a nombre de su clínica. Una persona de su equipo sigue la conversación en menos de 5 minutos.</p>
+      <ul class="stage-list">
+        <li>Respuesta automática al instante, con su nombre.</li>
+        <li>Seguimiento humano en menos de 5 minutos.</li>
+        <li>Mensaje automático a cada llamada perdida.</li>
+        <li>La cita queda en su agenda, con recordatorios.</li>
+      </ul>
+    </div>
+    <div class="rv">
+      <div class="phone" data-chat>
+        <div class="scr">
+          <div class="top"><span class="av" aria-hidden="true">P</span><div><b>Paciente</b><span>Mensaje directo</span></div></div>
+          <div class="body" aria-label="Conversación de ejemplo">
+            <span class="msg sys" data-wait="500">Lunes, 8:04 pm</span>
+            <div class="msg p" data-wait="900">Hola, ¿cuánto cuesta una valoración de carillas?<time>8:04 pm</time></div>
+            <div class="msg c" data-wait="1400"><span class="who">Respuesta automática</span>Hola, gracias por escribir a Clínica <span class="ph">[NOMBRE]</span>. Ya recibimos su mensaje: en unos minutos le responde una persona del equipo. Si prefiere, puede elegir su horario aquí.<time>8:04 pm</time></div>
+            <div class="msg c" data-wait="1400"><span class="who">Recepción</span>Hola, con gusto. El costo depende de su caso y la valoración lo aclara, sin compromiso. ¿Le queda bien el jueves a las 10:30?<time>8:08 pm</time></div>
+            <div class="msg p" data-wait="900">Sí, el jueves.<time>8:09 pm</time></div>
+            <div class="booked" data-wait="900"><b>Cita agendada · Jueves, 10:30</b>Recordatorios 48 h y 2 h antes.</div>
+            <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+      <p class="disclaim">Simulación ilustrativa. No es una conversación real.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section tight band" id="calculadora" aria-labelledby="h-calc">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Calculadora</span>
+      <h2 id="h-calc">¿Cuánto pierde en la etapa 4?</h2>
+      <p class="lede">Mueva los tres valores con los números de su clínica.</p>
+    </div>
+    <form class="calc rv" data-calc>
+      <div class="in"><div class="field">
+  <label for="c-valuex">Valor de un paciente nuevo (MXN) <output data-out="value">$8,000</output></label>
+  <p class="hint">Lo que deja en promedio un paciente nuevo en su primer tratamiento.</p>
+  <div class="row"><input id="c-valuex" type="range" name="value" data-sync="value" min="1000" max="100000" step="500" value="8000"></div>
+</div><div class="field">
+  <label for="c-inqx">Mensajes de pacientes al mes <output data-out="inq">60</output></label>
+  <p class="hint">WhatsApp, Instagram, Facebook y llamadas, todo junto.</p>
+  <div class="row"><input id="c-inqx" type="range" name="inq" data-sync="inq" min="10" max="500" step="5" value="60"></div>
+</div><div class="field">
+  <label for="c-ratex">De cada 100 mensajes, ¿cuántos agendan? <output data-out="rate">40%</output></label>
+  <p class="hint">Su tasa de agenda actual, en porcentaje.</p>
+  <div class="row"><input id="c-ratex" type="range" name="rate" data-sync="rate" min="0" max="100" step="1" value="40"></div>
 </div></div>
+      <div class="out on-dark" aria-live="polite">
+  <span class="k">Lo que hoy se queda sin agendar, cada mes</span>
+  <span class="big" data-out="lostPesos">$288,000</span>
+  <p><b data-out="lost" style="color:#fff">36</b> pacientes le escribieron y no agendaron.</p>
+  
+  <p class="note">Son sus números, no nuestra promesa.</p>
 </div>
+    </form>
+    <p style="margin-top:20px"><a class="link" href="/calculadora">Abrir la calculadora completa y ver cómo se calcula</a></p>
+  </div>
 </section>
 
-<!-- 6 · MISIÓN · adaptado de UI Layouts "text-scroll-animation" -->
-<section class="sec mission">
-<div class="wrap">
-<div class="eyebrow">Nuestra misión</div>
-<h2><span class="w" style="--k:0">Que</span> <span class="w" style="--k:1">ninguna</span> <span class="w" style="--k:2">buena</span> <span class="w" style="--k:3">clínica</span> <span class="w" style="--k:4">en</span> <span class="w" style="--k:5">Baja</span> <span class="w" style="--k:6">California</span> <span class="w" style="--k:7">pierda</span> <span class="w" style="--k:8">un</span> <span class="w" style="--k:9">paciente</span> <span class="w" style="--k:10">por</span> <span class="w" style="--k:11">no</span> <span class="w" style="--k:12">contestar</span> <span class="w" style="--k:13">a</span> <span class="w" style="--k:14">tiempo.</span></h2>
-<div class="rule"></div>
-<p>Nos metemos a fondo en tu operación, te decimos la verdad sobre tus números y medimos lo único que importa: consultas agendadas. Si no las movemos, te lo decimos antes que nadie.</p>
-</div>
+<section class="section" id="plan" aria-labelledby="h-plan">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">El plan</span>
+      <h2 id="h-plan">De la instalación a su primer reporte.</h2>
+    </div>
+    <ol class="timeline">
+      <li class="rv"><span class="when">Días 1–5</span><p>Diagnóstico, ficha de Google, respuesta automática y mensaje a cada llamada perdida.</p></li>
+      <li class="rv"><span class="when">Semana 2</span><p>Sistema de reseñas y recordatorios de cita.</p></li>
+      <li class="rv"><span class="when">Semanas 3–4</span><p>Página de agenda y SEO local.</p></li>
+      <li class="rv"><span class="when">Mes 2</span><p>Contenido y testimonios, siempre con consentimiento por escrito.</p></li>
+      <li class="rv"><span class="when">Mes 3 en adelante</span><p>Anuncios, UGC e influencers. Solo cuando las etapas 1 a 5 ya funcionan.</p></li>
+    </ol>
+    <div class="tl-notes">
+      <p><b>Su tiempo:</b> 5 minutos para verificar Google y 20 minutos de arranque.</p>
+      <p><b>Cada lunes:</b> su reporte con mensajes contestados, reseñas nuevas y citas agendadas.</p>
+    </div>
+    <div class="cta-row"><a class="btn" href="#agenda">Agende su diagnóstico de 15 minutos <span class="arr" aria-hidden="true">→</span></a></div>
+  </div>
 </section>
 
-<!-- 7 · PREGUNTAS · adaptado de UI Layouts "faq-minimilastic" -->
-<section class="sec">
-<div class="wrap faq">
-<h2 class="reveal">Preguntas frecuentes</h2>
-<details name="faq" open><summary>¿Y si ya tengo recepcionista?<span class="plus" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Perfecto. Nosotros contestamos rápido, damos seguimiento y agendamos; tu recepción recibe al paciente ya agendado y se concentra en quien está en la clínica.</p></details>
-<details name="faq"><summary>¿Quién le contesta a mis pacientes?<span class="plus" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Tu clínica, con su nombre y su tono. Nosotros operamos detrás. Nunca damos consejo médico: cualquier pregunta clínica pasa directo a ti o a quien tú designes.</p></details>
-<details name="faq"><summary>¿Qué pasa con los datos de mis pacientes?<span class="plus" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Los chats y registros son de tu clínica. Los datos personales se tratan conforme a tu aviso de privacidad y a la LFPDPPP.</p></details>
-<details name="faq"><summary>¿Y si no funciona?<span class="plus" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>El primer mes es gratis. Si no te convence, cancelas antes de que termine y no pagas nada.</p></details>
-<details name="faq"><summary>¿Cuánto cuesta?<span class="plus" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>Depende de cuántos mensajes recibe tu clínica y de qué necesitas. Te damos el precio exacto en la llamada de 20 minutos, por escrito y sin letra chica. Para las primeras 10 clínicas: el primer mes es gratis y el segundo va con 30% de descuento.</p></details>
-<details name="faq"><summary>¿Cuánto tardan en arrancar?<span class="plus" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p>5 días desde que firmamos. En menos de una semana ya estamos contestando a tus pacientes.</p></details>
-</div>
+<section class="section tight band" id="investigaciones" aria-labelledby="h-inv">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Investigaciones</span>
+      <h2 id="h-inv">Lo que encontramos en Tijuana.</h2>
+    </div>
+    <div class="research">
+      <a class="r-tile rv" href="/investigaciones/clinicas-tijuana-8pm">
+        <span class="fig">19<small>de 26</small></span>
+        <h3>¿Le contestan las clínicas de Tijuana a un paciente a las 8 pm?</h3>
+        <p>Le escribimos a 26 clínicas de Tijuana a las 8 pm, como pacientes. 19 no contestaron en ese momento o tenían el enlace de WhatsApp roto.</p>
+        <span class="go">Leer →</span>
+      </a>
+      <a class="r-tile rv" href="/investigaciones/resenas-clinicas-tijuana">
+        <span class="fig">4,963</span>
+        <h3>Qué dicen 4,963 reseñas de clínicas en Tijuana.</h3>
+        <p>Reseñas de Doctoralia y Google Maps. <span class="ph">[Leo: confirmar antes de publicar]</span></p>
+        <span class="go">Leer →</span>
+      </a>
+      <a class="r-tile rv" href="/investigaciones/como-eligen-medico-los-pacientes">
+        <span class="fig" style="color:var(--ink)">5<small>estudios</small></span>
+        <h3>Cómo eligen médico los pacientes.</h3>
+        <p>Lo que dice la investigación publicada, con referencias completas.</p>
+        <span class="go">Leer →</span>
+      </a>
+    </div>
+  </div>
 </section>
 
-<!-- 8 · CIERRE + PIE · adaptado de UI Layouts "footer-bold" -->
+<section class="section" id="fundador" aria-labelledby="h-fun">
+  <!-- [founder.mp4]: video opcional del fundador. Colóquelo en /img/founder.mp4 junto a la foto. -->
+  <div class="wrap founder">
+    <div class="f-photo rv" role="img" aria-label="Foto de Leo, fundador de Meridian (pendiente)"><span class="ph">[LEO_PHOTO]</span></div>
+    <div class="rv">
+      <h2 id="h-fun" class="sr">Quién está detrás</h2>
+      <blockquote><span class="ph">[LEO WRITES: línea 1]</span><br><span class="ph">[LEO WRITES: línea 2]</span></blockquote>
+      <cite>Leo, fundador de Meridian</cite>
+    </div>
+  </div>
+</section>
+
+<section class="section tight band" id="como-trabajamos" aria-labelledby="h-ct">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Cómo trabajamos</span>
+      <h2 id="h-ct">Decidimos juntos.</h2>
+      <p class="lede">Usted conoce a sus pacientes. Nosotros, el embudo. Ninguna decisión se toma sin usted.</p>
+    </div>
+    <ol class="steps">
+      <li class="rv"><span class="n">01</span><h3>Diagnóstico</h3><p>Revisamos sus seis etapas y le mostramos dónde se pierden pacientes.</p></li>
+      <li class="rv"><span class="n">02</span><h3>Opciones</h3><p>Con pros y contras de cada una, incluida la de no trabajar con nosotros.</p></li>
+      <li class="rv"><span class="n">03</span><h3>Lo que a usted le importa</h3><p>Su especialidad, su capacidad y el tipo de paciente que quiere atender.</p></li>
+      <li class="rv"><span class="n">04</span><h3>Decidimos y medimos</h3><p>Decidimos juntos y medimos cada lunes.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="para-quien" aria-labelledby="h-fit">
+  <div class="wrap">
+    <div class="head rv"><h2 id="h-fit">No es para todos.</h2></div>
+    <div class="fit">
+      <div class="yes rv"><h3>Es para usted si</h3><ul><li>Tiene consulta privada.</li><li>Recibe más mensajes de los que alcanza a contestar.</li><li>Quiere medir resultados.</li></ul></div>
+      <div class="no rv"><h3>No es para usted si</h3><ul><li>Busca solo likes.</li><li>No quiere verificar su ficha de Google.</li><li>No puede atender a más pacientes.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="section tight" id="preguntas" aria-labelledby="h-faq">
+  <div class="wrap narrow">
+    <div class="head rv"><h2 id="h-faq">Preguntas frecuentes</h2></div>
+    <div class="faq">
+      <details><summary>¿Qué cuenta como paciente nuevo?</summary><div class="a"><p><span class="ph">[LEO DEFINE: alguien que nunca ha sido paciente de su clínica / cualquier paciente agendado a través del sistema]</span>. Lo dejamos por escrito antes de empezar.</p></div></details><details><summary>¿Y si en 30 días no llega ninguno?</summary><div class="a"><p>No nos debe nada. La instalación no tiene costo y la mensualidad empieza solo cuando llega el primer paciente nuevo a través del sistema.</p></div></details><details><summary>¿Quién le contesta a mis pacientes?</summary><div class="a"><p>Su clínica, con su nombre. La respuesta automática sale a nombre de su clínica y su equipo da el seguimiento. Nunca damos consejo médico: las preguntas clínicas las responde usted o su equipo.</p></div></details><details><summary>¿Qué pasa con los datos de mis pacientes?</summary><div class="a"><p>Los datos de sus pacientes son de su clínica. Los tratamos conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP) y a nuestro <a class="link" href="/aviso-de-privacidad">aviso de privacidad</a>.</p></div></details><details><summary>¿Ya tengo agencia o recepcionista?</summary><div class="a"><p>No reemplazamos a nadie. Su recepción contesta mejor con respuesta automática, recordatorios y agenda en línea, y su agencia puede seguir con lo suyo. En el diagnóstico revisamos juntos qué hace cada quien.</p></div></details><details><summary>¿Cuánto cuesta?</summary><div class="a"><p>La instalación no tiene costo. La mensualidad es de <span class="ph">[PRICE]</span> y se la damos por escrito en el diagnóstico, antes de que decida nada.</p></div></details><details><summary>¿De quién son los activos?</summary><div class="a"><p>De la clínica: su ficha de Google, sus reseñas, su página, sus contactos y sus cuentas. Si un día deja de trabajar con nosotros, todo se queda con usted.</p></div></details>
+    </div>
+    <div class="faq-cta"><a class="btn" href="#agenda">Agende su diagnóstico de 15 minutos <span class="arr" aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
+<section class="section final on-dark" id="agenda" aria-labelledby="h-ag">
+  <div class="wrap">
+    <h2 id="h-ag">15 minutos. Le decimos si sí, si no o si todavía no.</h2>
+    <ul class="three">
+      <li><b>15 minutos</b><span>Por videollamada, a la hora que usted elija.</span></li>
+      <li><b>Específico para su especialidad</b><span>Revisamos sus seis etapas, no un guion genérico.</span></li>
+      <li><b>Una respuesta honesta</b><span>Si no le conviene, se lo decimos.</span></li>
+    </ul>
+    <div class="ghl" data-ghl>
+      <div class="ph-box"><b style="font:600 20px var(--f-head)">Agende su diagnóstico de 15 minutos</b><p>Aquí se mostrará el calendario. <span class="ph">[GHL_CALENDAR_URL]</span></p><p><a class="btn" href="https://ig.me/m/_meridianmarketing" rel="noopener">Escríbanos por Instagram <span class="arr" aria-hidden="true">→</span></a></p></div>
+    </div>
+    <p class="alt">¿Prefiere escribir? Mándenos un mensaje directo por <a href="https://ig.me/m/_meridianmarketing" rel="noopener">Instagram</a>.</p>
+  </div>
+</section>
+
+</main>
 <footer class="foot">
-<div class="wrap">
-<div class="foot-top">
-<div class="foot-cta">
-<h2>Cuatro minutos hoy. Tu demo, hecha para tu clínica.</h2>
-<div class="slide"><a href="/demo">Desliza para tu demo</a><div class="knob" aria-hidden="true" onPointerDown="{{slideStart}}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div>
-<div style="font-size:16px;color:var(--grey)">¿Prefieres escribirnos? <a class="ig" href="https://ig.me/m/_meridianmarketing">Mándanos un mensaje por Instagram</a></div>
-</div>
-<div class="foot-cols">
-<div><p>Meridian</p><nav aria-label="Pie de página"><a href="/calculadora">Calculadora</a><a href="/metodologia">Metodología</a><a href="/demo">Demo</a></nav></div>
-<div><p>Dónde estamos</p><span><span>Tijuana, Baja California</span><a href="https://ig.me/m/_meridianmarketing">Instagram</a></span></div>
-</div>
-</div>
-<div class="giant" aria-hidden="true">Meridian</div>
-<div class="foot-bar">
-<span>© 2026 Meridian. Todos los derechos reservados.</span>
-<span><a href="/aviso-de-privacidad">Aviso de privacidad</a><a href="#">Volver arriba ↑</a></span>
-</div>
-</div>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="/"><svg viewBox="0 0 32 32" fill="none" stroke="#9B2226" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="16" r="11" stroke-width="2"/><ellipse cx="16" cy="16" rx="14.5" ry="5.5" transform="rotate(-22 16 16)" stroke-width="2"/><path d="M13 3l6 26M4 16h24" stroke-width="1.4" opacity=".85"/></svg><span>Meridian</span></a>
+      <p style="margin:14px 0 0;max-width:40ch">Agencia de crecimiento para médicos. Tijuana, Baja California.</p>
+    </div>
+    <ul>
+      <li><a href="/metodologia">Metodología</a></li>
+      <li><a href="/calculadora">Calculadora</a></li>
+      <li><a href="/investigaciones">Investigaciones</a></li>
+      <li><a href="https://www.instagram.com/_meridianmarketing/" rel="noopener">Instagram</a></li>
+      <li><a href="/aviso-de-privacidad">Aviso de privacidad</a></li>
+    </ul>
+    <div class="base"><span>© 2026 Meridian. Tijuana, B.C., México.</span><span>Nunca damos consejo médico.</span></div>
+  </div>
 </footer>
-
-</div>
-</template>
-<div id="dc-root"></div>
-<noscript><p style="padding:24px;font-family:sans-serif">Activa JavaScript para ver este sitio, o escríbenos por Instagram: @_meridianmarketing</p></noscript>
+<script src="/js/site.js" defer></script>
 </body>
 </html>

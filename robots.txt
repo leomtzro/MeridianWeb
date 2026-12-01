@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://meridian-50y.pages.dev/sitemap.xml

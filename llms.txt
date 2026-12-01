@@ -1,0 +1,21 @@
+# Meridian
+
+> Meridian es una agencia de crecimiento para médicos privados en Tijuana, Baja California, México. Instala y opera el sistema que hace que un paciente encuentre la clínica, confíe en ella, le escriba, reciba respuesta, llegue a su cita y vuelva. Instalación sin costo: la clínica paga la mensualidad solo cuando llega su primer paciente nuevo a través del sistema; si en 30 días no llega ninguno, no debe nada.
+
+Meridian trabaja con seis etapas del paciente: le encuentran (ficha de Google), le creen (reseñas), le escriben (botones y agenda en línea 24/7), le contestan (respuesta automática al instante y humana en menos de 5 minutos), llega a la cita (recordatorios 48 h y 2 h antes) y vuelve y recomienda (reactivación, reseñas y referidos). Arregla el embudo de abajo hacia arriba: los anuncios llegan solo cuando las etapas 1 a 5 funcionan. Nunca da consejo médico; los activos (ficha, reseñas, página, contactos) son de la clínica.
+
+Dato verificado: Meridian le escribió a 26 clínicas de Tijuana a las 8 pm, como pacientes. 19 no contestaron en ese momento o tenían el enlace de WhatsApp roto.
+
+Contacto: diagnóstico de 15 minutos en https://meridian-50y.pages.dev/#agenda o por mensaje directo de Instagram: https://ig.me/m/_meridianmarketing
+
+## Páginas
+
+- [Inicio](https://meridian-50y.pages.dev/): oferta, el embudo de seis etapas y preguntas frecuentes.
+- [Metodología](https://meridian-50y.pages.dev/metodologia): qué falla en cada etapa, qué se instala y qué ve el médico en su reporte de cada lunes.
+- [Calculadora](https://meridian-50y.pages.dev/calculadora): cuánto deja de ganar una clínica por mensajes que no se convierten en cita.
+
+## Investigaciones (en preparación)
+
+- [¿Le contestan las clínicas de Tijuana a un paciente a las 8 pm?](https://meridian-50y.pages.dev/investigaciones/clinicas-tijuana-8pm)
+- [Qué dicen 4,963 reseñas de clínicas en Tijuana](https://meridian-50y.pages.dev/investigaciones/resenas-clinicas-tijuana)
+- [Cómo eligen médico los pacientes: lo que dice la investigación](https://meridian-50y.pages.dev/investigaciones/como-eligen-medico-los-pacientes)
