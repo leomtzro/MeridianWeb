@@ -161,6 +161,7 @@ return {
   chatOpacity: stage >= V ? 0 : stage >= B ? 0.5 : 1,
   chatMax: stage >= V ? 0 : 900,
   chatMin: stage >= B ? 0 : 470,
+  fValue: ((value - 1000) / 990).toFixed(2), fInq: ((inquiries - 10) / 5.9).toFixed(2), fRate: ((rate - 5) / 0.85).toFixed(2),
   valueText: fmt(value), lostPesos: fmt(inquiries * (1 - rate / 100) * value * rate / 100), gain: fmt(inquiries * 0.1 * value * 12), lost: fmt(inquiries * (1 - rate / 100)),
   setValue: (e) => this.setState({ value: Number(e.target.value) }),
   setInquiries: (e) => this.setState({ inquiries: Number(e.target.value) }),

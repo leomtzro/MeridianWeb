@@ -103,6 +103,7 @@
           onBeforeElUpdated: function (from, to) {
             if (from.classList && from.classList.contains('slide') && from.classList.contains('drag')) return false;
             from.__h = to.__h;
+            if (from.tagName === 'DETAILS') { if (from.open) to.setAttribute('open', ''); else to.removeAttribute('open'); }
             if (from === document.activeElement && (from.tagName === 'INPUT' || from.tagName === 'TEXTAREA') && from.type !== 'checkbox' && from.type !== 'range') {
               to.value = from.value;
             }
