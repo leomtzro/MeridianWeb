@@ -200,9 +200,11 @@ input[type=range]{width:100%;height:44px;margin:0}
 .ask-l .eyebrow{color:var(--red-soft)}
 .ask-l h2{font-size:clamp(42px,6vw,82px);line-height:.98}
 .ask-l>p{margin:0;font-size:19px;line-height:1.55;color:rgba(255,255,255,0.78);max-width:620px}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chips a{min-height:50px;padding:0 22px;display:inline-flex;align-items:center;gap:10px;border-radius:999px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);box-shadow:inset 0 1px 0 rgba(255,255,255,0.16);font-size:16px;font-weight:600;text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
-.chips a:hover{background:var(--red);border-color:var(--red);transform:translateY(-2px)}
+.chips{font-size:19px;font-weight:600;line-height:1.7}
+.chips .it{white-space:nowrap}
+.chips i{font-style:normal;font-weight:400;color:rgba(255,255,255,0.35);margin:0 4px 0 12px}
+.chips a{color:#fff;text-decoration:none;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.chips a:hover{color:var(--red-soft);border-color:var(--red-soft)}
 .offer{border-radius:var(--r-xl);padding:8px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.14)}
 .offer-in{border-radius:calc(var(--r-xl) - 6px);background:#fff;color:var(--ink);padding:6px}
 .offer-top{border-radius:calc(var(--r-xl) - 10px);background:var(--cream-2);padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:14px}
@@ -390,7 +392,7 @@ input[type=range]{width:100%;height:44px;margin:0}
 <p>En un día hábil te mandamos por WhatsApp el diagnóstico de tu Instagram, cómo le contestaríamos a un paciente de tu especialidad y qué haríamos la primera semana. Todo antes de que decidas nada.</p>
 <div style="display:flex;flex-direction:column;gap:14px">
 <div style="font-size:17px;font-weight:600">Empieza aquí: ¿qué tipo de clínica tienes?</div>
-<div class="chips"><a href="/demo">Dental</a><a href="/demo">Cirugía estética</a><a href="/demo">Cirugía bariátrica</a><a href="/demo">Dermatología</a><a href="/demo">Ortopedia</a><a href="/demo">Otra especialidad</a></div>
+<div class="chips"><span class="it"><a href="/demo">Dental</a><i aria-hidden="true">|</i></span> <span class="it"><a href="/demo">Cirugía estética</a><i aria-hidden="true">|</i></span> <span class="it"><a href="/demo">Cirugía bariátrica</a><i aria-hidden="true">|</i></span> <span class="it"><a href="/demo">Dermatología</a><i aria-hidden="true">|</i></span> <span class="it"><a href="/demo">Ortopedia</a><i aria-hidden="true">|</i></span> <span class="it"><a href="/demo">Otra especialidad</a></span></div>
 <div style="font-size:15px;color:rgba(255,255,255,0.78)">3 secciones, unos 4 minutos.</div>
 </div>
 </div>
