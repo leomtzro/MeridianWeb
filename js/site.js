@@ -100,6 +100,59 @@
     } else render(12);
   }
 
+
+  /* ---- Hero: mensajes que se contestan al instante y llenan la agenda ---- */
+  var hx = d.querySelector('.hx');
+  if (hx && !reduce && 'IntersectionObserver' in window) {
+    var stage = hx.querySelector('.hx-stage'), layer = hx.querySelector('.hx-msgs');
+    var cellsAll = [].slice.call(hx.querySelectorAll('.hc-c'));
+    var Q = ['Hola, ¿tienen cita esta semana?', '¿Cuánto cuesta la valoración?', '¿Atienden el sábado?', 'Me duele una muela, ¿me pueden ver hoy?',
+             '¿Aceptan pacientes nuevos?', '¿Dónde están ubicados?', '¿Cuánto tarda la primera consulta?', 'Quiero agendar una revisión.'];
+    var L = ['Valoración', 'Primera cita', 'Consulta', 'Revisión'];
+    var T = ['7:52 pm', '8:04 pm', '8:31 pm', '9:15 pm', '10:41 pm', '6:48 am', '11:02 pm', '7:10 am'];
+    var qi = 0, running = false, timer = null;
+    hx.classList.add('hx-anim');
+    layer.innerHTML = '';
+    // empezar con la agenda casi vacía
+    cellsAll.forEach(function (c, i) { if (i % 5) { c.classList.remove('on'); } });
+    function spawn() {
+      var empty = cellsAll.filter(function (c) { return !c.classList.contains('on'); });
+      if (empty.length < 8) { // vaciar la agenda poco a poco para que el ciclo continúe
+        cellsAll.filter(function (c) { return c.classList.contains('on'); }).slice(0, 14).forEach(function (c, i) {
+          setTimeout(function () { c.classList.add('out'); setTimeout(function () { c.classList.remove('on', 'out', 'new'); }, 820); }, i * 60);
+        });
+        return;
+      }
+      if (stage.getBoundingClientRect().width < 900 && layer.children.length) return;
+      var cell = empty[Math.floor(Math.random() * empty.length)];
+      var b = d.createElement('div'); b.className = 'hx-b enter';
+      b.innerHTML = '<span class="hx-m">Paciente · ' + T[qi % T.length] + '</span><p>' + Q[qi % Q.length] + '</p><span class="hx-r">Contestado al instante</span>';
+      qi++;
+      var sr = stage.getBoundingClientRect(), narrow = sr.width < 900;
+      var x = narrow ? 16 + Math.random() * Math.max(10, sr.width - 250) : sr.width * (0.5 + Math.random() * 0.32);
+      var y = sr.height * (narrow ? 0.08 + Math.random() * 0.5 : 0.1 + Math.random() * 0.55);
+      b.style.left = x + 'px'; b.style.top = y + 'px';
+      layer.appendChild(b);
+      requestAnimationFrame(function () { requestAnimationFrame(function () { b.classList.remove('enter'); }); });
+      setTimeout(function () { b.classList.add('answered'); }, 900);
+      setTimeout(function () {
+        var cr = cell.getBoundingClientRect(), br = b.getBoundingClientRect();
+        var dx = cr.left + cr.width / 2 - (br.left + br.width / 2), dy = cr.top + cr.height / 2 - (br.top + br.height / 2);
+        b.style.transform = 'translate(' + dx + 'px,' + dy + 'px) scale(.18)'; b.style.opacity = '0';
+        setTimeout(function () {
+          cell.querySelector('b').textContent = L[Math.floor(Math.random() * L.length)];
+          cell.classList.add('on', 'new');
+          setTimeout(function () { cell.classList.remove('new'); }, 1400);
+          b.remove();
+        }, 700);
+      }, 2600);
+    }
+    function start() { if (running) return; running = true; spawn(); timer = setInterval(spawn, 1300); }
+    function stop() { running = false; clearInterval(timer); }
+    new IntersectionObserver(function (es) { es.forEach(function (e) { e.isIntersecting ? start() : stop(); }); }, { threshold: 0.15 }).observe(hx);
+    d.addEventListener('visibilitychange', function () { d.hidden ? stop() : start(); });
+  }
+
   /* ---- Demo de chat (etapa 4) ---- */
   var chat = d.querySelector('[data-chat]');
   if (chat && !reduce && 'IntersectionObserver' in window) {
