@@ -461,3 +461,59 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;background:#fff;borde
   .hx-b.s1{right:16px;top:12%}.hx-b.s2{right:auto;left:16px;top:56%}
 }
 @media (prefers-reduced-motion:reduce){.hc-c::before,.hx-b{transition:none!important}}
+
+.turn .turn-sub{color:#C9C6C0;margin-top:28px;max-width:60ch}
+
+/* Cinta de herramientas con logotipos */
+.tools .belt{width:100%;overflow:hidden;display:flex;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.belt-track{display:flex;align-items:center;gap:44px;margin:0;padding:6px 22px;list-style:none;flex:none;animation:belt 48s linear infinite}
+.belt:hover .belt-track{animation-play-state:paused}
+.belt li{display:flex;align-items:center;gap:10px;white-space:nowrap;color:#4a4a4f}
+.belt li svg{width:22px;height:22px;flex:none}
+.belt li b{font:600 17px/1 var(--f-head);letter-spacing:-.01em}
+.belt .mono{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border:1.6px solid currentColor;border-radius:3px;font:700 10px/1 var(--f-head);font-style:normal;letter-spacing:-.02em}
+@keyframes belt{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.belt-track{animation:none;flex-wrap:wrap;gap:14px 32px}.belt-track[aria-hidden]{display:none}.tools .belt{-webkit-mask-image:none;mask-image:none}}
+.no-js .belt-track[aria-hidden]{display:none}
+
+/* Seis mosaicos: 3 x 2 */
+#no-funciono .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:980px){#no-funciono .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){#no-funciono .tiles{grid-template-columns:1fr}}
+.m-calls,.m-report{width:84%;background:#fff;border:1px solid var(--line);font-size:11px}
+.m-calls .t,.m-report .t{font-weight:600;font-size:12px;padding:8px 10px;border-bottom:1px solid var(--line)}
+.m-calls .r{display:flex;justify-content:space-between;padding:7px 10px;border-bottom:1px solid var(--line)}
+.m-calls .r span:first-child{color:var(--red);font-weight:600}
+.m-calls .r span:last-child{color:var(--grey)}
+.m-calls .f{padding:7px 10px;color:var(--grey)}
+.m-report .r{display:grid;grid-template-columns:112px 1fr;align-items:center;gap:8px;padding:6px 10px}
+.m-report .r span{color:var(--grey)}
+.m-report .r i{display:block;height:8px;background:#D8CFC3}
+.m-report .r.z{border-top:1px solid var(--line);margin-top:4px;padding-top:8px}
+.m-report .r.z span{color:var(--ink);font-weight:600}
+.m-report .r.z b{color:var(--red)}
+
+/* Embudo: problema y solución con distinto aspecto */
+.f-phase.leak{color:var(--red)}
+.f-phase.fix{color:var(--azure)}
+.f-step.leak,.f-step.fix{border-top:0;border-left:3px solid;padding-left:clamp(18px,2.4vw,28px)}
+.f-step.leak{border-left-color:var(--red);background:linear-gradient(90deg,rgba(155,34,38,.06),rgba(155,34,38,0) 70%)}
+.f-step.fix{border-left-color:var(--azure);background:linear-gradient(90deg,rgba(22,98,196,.06),rgba(22,98,196,0) 70%)}
+.f-step.leak + .f-step.leak,.f-step.fix + .f-step.fix{margin-top:2px}
+.f-step.leak h3{color:#3a3a3e;font-weight:500}
+.f-step.fix h3{color:var(--ink);font-weight:700}
+.f-step.leak .n{color:var(--red)}
+.f-step.fix .n{color:var(--azure)}
+.f-step .tag{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;padding:5px 9px;border-radius:2px;color:#fff!important}
+.f-step .tag svg{width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:square}
+.f-step.leak .tag{background:var(--red)}
+.f-step.fix .tag{background:var(--azure)}
+
+/* Plan: herramientas por fase */
+.tl-logos{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;color:#4a4a4f}
+.tl-logos svg{width:20px;height:20px}
+.tl-logos .mono{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border:1.6px solid currentColor;border-radius:3px;font:700 9px/1 var(--f-head);font-style:normal}
+.timeline li.rv.in .tl-logos > *{animation:tlpop .5s cubic-bezier(.2,.8,.2,1) both}
+.timeline li.rv.in .tl-logos > :nth-child(2){animation-delay:.08s}.timeline li.rv.in .tl-logos > :nth-child(3){animation-delay:.16s}.timeline li.rv.in .tl-logos > :nth-child(4){animation-delay:.24s}
+@keyframes tlpop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.timeline li.rv.in .tl-logos > *{animation:none}}
