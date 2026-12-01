@@ -139,7 +139,8 @@ input[type=range]{width:100%;height:44px;margin:0}
 .s-big{font-family:var(--display);font-size:clamp(44px,5.6vw,80px);font-weight:700;letter-spacing:-0.045em;line-height:1;color:#F2A7A9;white-space:nowrap}
 .s-main p{margin:0;font-size:17px;line-height:1.5;color:#b9b9bf;max-width:440px}
 .s-main p b{color:#fff}
-.s-ctrl{grid-column:span 3;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:22px}
+.s-ctrl{grid-column:span 3;background:none;border:0;border-radius:0;overflow:visible;padding:8px 4px 8px 12px;display:flex;flex-direction:column;justify-content:center;gap:22px}
+@media (max-width:900px){.s-ctrl{padding:12px 0}}
 .rng label{display:flex;justify-content:space-between;gap:12px;font-size:16px;font-weight:600;margin-bottom:2px}
 .rng label span:last-child{font-family:var(--display);color:var(--red);font-size:18px;letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
 .rng input{-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer}
