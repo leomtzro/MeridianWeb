@@ -23,7 +23,7 @@ const fmt = (n) => Math.round(n).toLocaleString('es-MX');
 return {
   slideStart: (e) => this.slideStart(e),
   accent, value, inquiries, rate,
-  valueText: fmt(value), lostPesos: fmt(inquiries * (1 - rate / 100) * value * rate / 100), gain: fmt(inquiries * 0.1 * value * 12), lost: fmt(inquiries * (1 - rate / 100)),
+  valueText: fmt(value), lostPesos: fmt(inquiries * (1 - rate / 100) * value), gain: fmt(inquiries * 0.1 * value * 12), lost: fmt(inquiries * (1 - rate / 100)),
   setValue: (e) => this.setState({ value: Number(e.target.value) }),
   setInquiries: (e) => this.setState({ inquiries: Number(e.target.value) }),
   setRate: (e) => this.setState({ rate: Number(e.target.value) }),
