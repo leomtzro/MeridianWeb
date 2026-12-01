@@ -119,6 +119,8 @@ input[type=range]{width:100%;height:44px;margin:0}
 .ticks{display:flex;flex-direction:column;gap:12px;margin-top:4px}
 .ticks div{display:flex;gap:12px;font-size:16px;line-height:1.45;align-items:flex-start}
 .ticks svg{flex:none;margin-top:2px;color:var(--red)}
+.b-demo{grid-column:1/-1;display:flex;justify-content:center}
+.b-demo .device{margin:24px auto 0}
 .b-steps{grid-column:1/-1;background:linear-gradient(135deg,#232326,var(--night));color:#fff;display:grid;grid-template-columns:minmax(220px,1fr) 2.4fr;gap:28px 48px;align-items:start}
 .b-steps .eyebrow{color:var(--red-soft)}
 .b-steps::before{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(155,34,38,0.55),transparent 65%);filter:blur(10px)}
@@ -316,19 +318,91 @@ input[type=range]{width:100%;height:44px;margin:0}
 </div>
 </div>
 <div class="b-list reveal"><h3>Qué recibes</h3></div>
-<div class="card b-steps reveal">
-<div style="display:flex;flex-direction:column;gap:14px">
-<div class="eyebrow">Qué sigue</div>
-<h3>Cuatro pasos, sin compromiso.</h3>
+<div class="b-demo reveal"><div class="device"><div class="device-in">
+<div style="font-size:13px;color:#6E6E73;font-weight:500;display:flex;justify-content:space-between;gap:12px"><span>De {{channel}} a Ingreso en 4 pasos</span></div>
+<div aria-hidden="true" style="display:flex;gap:8px;margin-bottom:4px">
+<sc-for list="{{rail}}" as="r" hint-placeholder-count="4"><div style="flex:1;display:flex;flex-direction:column;gap:6px"><div style="{{r.bar}}"></div><div style="{{r.text}}">{{r.label}}</div></div></sc-for>
 </div>
-<div class="steps4">
-<div class="step"><b>1</b><span>Llenas el cuestionario: 4 minutos.</span></div>
-<div class="step"><b>2</b><span>En 1 día hábil recibes tu demo por WhatsApp.</span></div>
-<div class="step"><b>3</b><span>Llamada de 20 minutos para revisarla.</span></div>
-<div class="step"><b>4</b><span>Si te gusta, empezamos en 5 días. El primer mes es gratis y el segundo va con 30% de descuento.</span></div>
+<div style="display:flex;flex-direction:column;opacity:{{chatOpacity}};max-height:{{chatMax}}px;overflow:hidden;transition:opacity .5s ease,max-height .7s ease;min-height:{{chatMin}}px">
+<div aria-hidden="true" style="flex:1;display:flex;flex-direction:column;border:1px solid rgba(0,0,0,0.08);border-radius:4px;overflow:hidden;background:{{appBg}}">
+<div style="display:flex;align-items:center;gap:10px;padding:10px 12px;background:{{hdBg}};border-bottom:1px solid {{hdLine}};color:{{hdFg}}">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="{{hdFg}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg>
+<div style="{{ringStyle}}"><div style="width:34px;height:34px;border-radius:50%;background:{{avBg}};color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700">{{contactInit}}</div></div>
+<div style="line-height:1.2"><div style="font-size:15px;font-weight:600">{{contactName}}</div><div style="font-size:12px;color:{{hdSub}}">{{contactStatus}}</div></div>
 </div>
-<div class="slide light"><a href="/demo">Desliza para tu demo</a><div class="knob" aria-hidden="true" onPointerDown="{{slideStart}}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div>
+<div style="flex:1;min-height:{{bodyMin}}px;padding:14px 12px;display:flex;flex-direction:column;gap:6px;background:{{bodyBg}}">
+<sc-if value="{{ctxWA}}" hint-placeholder-val="{{false}}"><div class="pop" style="align-self:center;background:#182229;color:#a1afb6;font-size:12px;padding:4px 10px;border-radius:6px;margin-bottom:6px">HOY</div></sc-if>
+<sc-if value="{{ctxIG}}" hint-placeholder-val="{{false}}"><div class="pop" style="align-self:flex-start;max-width:250px;margin-bottom:4px">
+<div style="font-size:12px;color:#a8a8a8;margin-bottom:6px">Respondió a una publicación de tu clínica</div>
+<div style="border:1px solid #262626;border-radius:12px;overflow:hidden;background:#121212;color:#f5f5f5">
+<div style="display:flex;gap:8px;align-items:center;padding:8px 10px"><div style="width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#6a5cff,#c13584)"></div><span style="font-size:13px;font-weight:600">tuclinica</span></div>
+<div style="height:140px;background:linear-gradient(135deg,#12354a,#1f6f8b 60%,#3aa9a0);padding:14px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px"><div style="font-size:21px;font-weight:700;line-height:1.05;color:#fff">Manga gástrica</div><div style="font-size:12px;color:#ffffff">Valoración por videollamada</div></div>
+</div></div></sc-if>
+<sc-if value="{{ctxFB}}" hint-placeholder-val="{{false}}"><div class="pop" style="align-self:center;width:100%;max-width:300px;margin-bottom:6px">
+<div style="font-size:12px;color:#b0b3b8;text-align:center;margin-bottom:6px">Roberto empezó la conversación desde tu anuncio</div>
+<div style="background:#242526;border:1px solid #3e4042;border-radius:8px;overflow:hidden;color:#e4e6eb">
+<div style="padding:8px 12px;font-size:12px;color:#b0b3b8">Anuncio · Patrocinado · tu clínica</div>
+<div style="height:110px;background:linear-gradient(135deg,#1c3b8a,#3d7bf0);padding:14px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px"><div style="font-size:20px;font-weight:700;line-height:1.05;color:#fff">Dolor de rodilla</div><div style="font-size:12px;color:#ffffff">Valoración con especialista</div></div>
+<div style="padding:8px 12px;font-size:13px;font-weight:600">Agenda tu valoración</div>
+</div></div></sc-if>
+<sc-for list="{{items}}" as="m" hint-placeholder-count="3">
+<div style="display:contents">
+<sc-if value="{{m.isP}}" hint-placeholder-val="{{true}}"><div class="pop" style="{{m.style}}"><span>{{m.text}}</span><sc-if value="{{m.waMeta}}" hint-placeholder-val="{{false}}"><span style="float:right;margin:6px 0 0 10px;font-size:11px;color:#a1afb6">{{m.time}}</span></sc-if></div></sc-if>
+<sc-if value="{{m.isC}}" hint-placeholder-val="{{false}}"><div class="pop" style="{{m.style}}"><span>{{m.text}}</span><sc-if value="{{m.waMeta}}" hint-placeholder-val="{{false}}"><span style="float:right;margin:6px 0 0 10px;font-size:11px;color:#a1afb6">{{m.time}} <span style="color:#53bdeb">✓✓</span></span></sc-if></div></sc-if>
+<sc-if value="{{m.isT}}" hint-placeholder-val="{{false}}"><div class="pop" style="{{m.style}}"><span class="dot"></span><span class="dot" style="animation-delay:.15s"></span><span class="dot" style="animation-delay:.3s"></span></div></sc-if>
 </div>
+</sc-for>
+</div>
+<div style="padding:8px 12px;background:{{hdBg}};border-top:1px solid {{hdLine}}"><div style="border:1px solid {{inLine}};background:{{inBg}};border-radius:980px;padding:9px 16px;font-size:14px;color:{{inFg}}">{{inText}}</div></div>
+</div>
+</div>
+
+<sc-if value="{{showBookingSimple}}" hint-placeholder-val="{{false}}">
+<div class="card-in" style="background:#ffffff;color:#1d1d1f;border-radius:4px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,0.45)">
+<div style="background:{{accent}};color:#fff;padding:10px 20px;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;letter-spacing:0.06em"><span>{{bkDay}}</span><span style="display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>CITA CONFIRMADA</span></div>
+<div style="padding:20px;display:flex;gap:20px;align-items:center;flex-wrap:wrap">
+<div style="font-size:56px;font-weight:700;letter-spacing:-0.04em;line-height:1">{{bkTime}}</div>
+<div style="flex:1 1 180px"><div style="font-size:17px;font-weight:600">{{bkTitle}}</div><div style="font-size:14px;color:#6E6E73;margin-top:2px">{{bkWho}}</div></div>
+</div>
+<div style="border-top:1px dashed #6E6E73;padding:12px 20px;font-size:14px;color:#6E6E73">{{bkNote}}</div>
+</div>
+</sc-if>
+
+<sc-if value="{{showAgenda}}" hint-placeholder-val="{{false}}">
+<div class="card-in" style="background:#ffffff;color:#1d1d1f;border-radius:4px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,0.45)">
+<div style="padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:8px 12px;flex-wrap:wrap;border-bottom:1px solid #e3e3e8;background:#f5f7fb"><div style="font-size:15px;font-weight:600">Agenda · martes 10 de noviembre</div><div style="font-size:13px;color:#6E6E73">Agenda de tu clínica</div></div>
+<div style="display:flex;border-bottom:1px solid #e3e3e8"><div style="flex:none;width:72px;padding:14px 0 0 20px;font-size:13px;color:#6E6E73;box-sizing:border-box">3:00 pm</div><div style="flex:1;padding:8px 12px"><div style="border:1px dashed #6E6E73;border-radius:4px;padding:10px 12px;font-size:13px;color:#6E6E73">Horario disponible</div></div></div>
+<div style="display:flex;border-bottom:1px solid #e3e3e8"><div style="flex:none;width:72px;padding:18px 0 0 20px;font-size:13px;color:#6E6E73;box-sizing:border-box">4:00 pm</div>
+<div style="flex:1;padding:8px 12px"><div style="background:{{agBg}};color:{{agFg}};border-radius:4px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;transition:background .5s ease">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><span style="font-size:16px;font-weight:600">María F. · Valoración bariátrica</span><span style="background:{{agBadgeBg}};color:#ffffff;font-size:12px;font-weight:600;padding:3px 10px;border-radius:980px">{{agStatus}}</span></div>
+<div style="font-size:13px">Videollamada · 30 min · Paciente nueva · vía Instagram</div></div></div></div>
+<div style="display:flex"><div style="flex:none;width:72px;padding:18px 0 0 20px;font-size:13px;color:#6E6E73;box-sizing:border-box">5:00 pm</div><div style="flex:1;padding:8px 12px"><div style="background:#eef0f4;color:#6E6E73;border-radius:4px;padding:12px 14px;font-size:14px">Carlos T. · Seguimiento posoperatorio</div></div></div>
+<sc-if value="{{agVisit}}" hint-placeholder-val="{{false}}"><div style="border-top:1px dashed #6E6E73;padding:12px 20px;font-size:14px;color:#9B2226;font-weight:600">Videollamada realizada. Siguiente paso: cirugía programada para la próxima semana.</div></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{showVisitSimple}}" hint-placeholder-val="{{false}}">
+<div class="card-in" style="background:#ffffff;color:#1d1d1f;border-radius:4px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,0.45)">
+<div style="background:#1d1d1f;color:#fff;padding:10px 20px;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;letter-spacing:0.06em"><span>{{vsBanner}}</span><span style="display:flex;align-items:center;gap:8px"><span class="dot" style="background:#1E8E3E"></span>EN CONSULTA</span></div>
+<div style="padding:20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+<div style="width:56px;height:56px;border-radius:50%;background:#FFFFFF;color:#9B2226;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:700">{{vsInit}}</div>
+<div style="flex:1 1 180px"><div style="font-size:19px;font-weight:600;letter-spacing:-0.01em">{{vsTitle}}</div><div style="font-size:14px;color:#6E6E73;margin-top:2px">{{vsSub}}</div></div>
+</div>
+<div style="border-top:1px dashed #6E6E73;padding:12px 20px;font-size:14px;color:#6E6E73">{{vsFoot}}</div>
+</div>
+</sc-if>
+
+<sc-if value="{{showMoney}}" hint-placeholder-val="{{false}}">
+<div class="card-in" style="background:linear-gradient(135deg,#2A2A2D,#111113);color:#ffffff;border-radius:4px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,0.45)">
+<div style="padding:10px 20px;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;letter-spacing:0.06em;border-bottom:1px solid rgba(0,0,0,0.125)"><span>INGRESO DE ESTE PACIENTE</span><span>{{mCur}}</span></div>
+<div style="padding:24px 20px 20px;display:flex;flex-direction:column;gap:6px">
+<div style="font-size:clamp(52px,9vw,80px);font-weight:700;letter-spacing:-0.04em;line-height:1">+${{moneyText}}</div>
+<div style="font-size:19px;font-weight:600;letter-spacing:-0.01em">{{mCaption}}</div>
+</div>
+<div style="border-top:1px dashed rgba(255,255,255,0.45);padding:12px 20px;font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><span>Ejemplo ilustrativo con ${{mAmountText}} {{mCur}} por paciente</span></div>
+</div>
+</sc-if>
+</div></div></div>
 </div>
 </section>
 
